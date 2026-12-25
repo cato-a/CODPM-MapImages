@@ -113,9 +113,6 @@
         "ns_trainingground": [
             "trainingground"
         ],
-        "gg_harbor": [
-            "gg_harbor_extra"
-        ],
         "mp_uo_stanjel": [
             "mp_stanjel"
         ],
@@ -161,6 +158,10 @@
             "mohsh_berlin_am",
             "mohsh_berlin_bri",
             "mohsh_berlin_rus"
+        ],
+        "mp_thunderville": [
+            "swat_thunderville"
         ]
     }
 }
+
