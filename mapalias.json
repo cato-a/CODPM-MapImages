@@ -106,6 +106,27 @@
         ],
         "ramadi": [
             "rev_ramadi_uo"
+        ],
+        "jm_barnjump2": [
+            "jm_barnjump2_easy",
+            "jm_barnjump2_hard"
+        ],
+        "v_forgottentomb": [
+            "v_forgottentomb_small"
+        ],
+        "v_sequence": [
+            "v_sequence_small"
+        ],
+        "mohsh_berlin": [
+            "mohsh_berlin_am",
+            "mohsh_berlin_bri",
+            "mohsh_berlin_rus"
+        ],
+        "mp_amberville_2": [
+            "mp_amberville"
+        ],
+        "mp_uo_stanjel": [
+            "mp_stanjel"
         ]
     }
 }
