@@ -107,6 +107,46 @@
         "ramadi": [
             "rev_ramadi_uo"
         ],
+        "ns_bunkercourt2": [
+            "bunkercourt2_a_vs_g"
+        ],
+        "ns_trainingground": [
+            "trainingground"
+        ],
+        "gg_harbor": [
+            "gg_harbor_extra"
+        ],
+        "mp_uo_stanjel": [
+            "mp_stanjel"
+        ],
+        "mp_amberville_2": [
+            "swat_amberville_2",
+            "mp_amberville"
+        ],
+        "mp_bunkermay_d": [
+            "swat_bunkermay_d"
+        ],
+        "mp_bunkermay_n": [
+            "swat_bunkermay_n"
+        ],
+        "mp_cargo": [
+            "swat_cargo"
+        ],
+        "mp_valley_day_v3": [
+            "swat_valley_day_v3"
+        ],
+        "mp_valley_night_v3": [
+            "swat_valley_night_v3"
+        ],
+        "nm_lazertag": [
+            "nm_lazertag_maxawe"
+        ],
+        "sandboxx_mtl": [
+            "sandbox_mm"
+        ],
+        "the_farm": [
+            "the_farm_final"
+        ],
         "jm_barnjump2": [
             "jm_barnjump2_easy",
             "jm_barnjump2_hard"
@@ -121,12 +161,6 @@
             "mohsh_berlin_am",
             "mohsh_berlin_bri",
             "mohsh_berlin_rus"
-        ],
-        "mp_amberville_2": [
-            "mp_amberville"
-        ],
-        "mp_uo_stanjel": [
-            "mp_stanjel"
         ]
     }
 }
