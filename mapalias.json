@@ -161,7 +161,37 @@
         ],
         "mp_thunderville": [
             "swat_thunderville"
+        ],
+        "daybreak2.0": [
+            "swat_daybreak2.0"
+        ],
+        "mp_offensive": [
+            "uo_offensive"
+        ],
+        "the_bridge": [
+            "moh_bridge_sdver"
+        ],
+        "mp_el_mechili": [
+            "mp_el_mechili_american",
+            "mp_el_mechili_british"
+        ],
+        "mp_sps_gas_arena_cod": [
+            "mp_sps_sniper_arena_cod"
+        ],
+        "mp_shipment": [
+            "dob_shipment"
+        ],
+        "winterwonderland": [
+            "dob_winterwonderland"
+        ],
+        "geuner_toybox": [
+            "geuner_sniper_toybox"
+        ],
+        "midnight": [
+            "swat_midnight"
+        ],
+        "st_eugene_final": [
+            "st_eugene"
         ]
     }
 }
-
