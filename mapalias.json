@@ -146,7 +146,8 @@
             "sandbox_mtl"
         ],
         "the_farm": [
-            "the_farm_final"
+            "the_farm_final",
+            "the_farm_final_o"
         ],
         "jm_barnjump2": [
             "jm_barnjump2_easy",
@@ -261,6 +262,15 @@
         ],
         "mp_adlerstein": [
             "swat_adlerstein"
+        ],
+        "street": [
+            "streetfixed"
+        ],
+        "townville": [
+            "townville_beta"
+        ],
+        "toybox_bloodbath": [
+            "swat_toybox_bloodbath"
         ]
     }
 }
