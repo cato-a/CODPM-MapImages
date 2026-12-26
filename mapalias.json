@@ -121,7 +121,8 @@
         ],
         "mp_amberville_2": [
             "swat_amberville_2",
-            "mp_amberville"
+            "mp_amberville",
+            "mp_uo_amberville_2"
         ],
         "mp_bunkermay_d": [
             "swat_bunkermay_d"
@@ -174,11 +175,13 @@
             "uo_offensive"
         ],
         "the_bridge": [
-            "moh_bridge_sdver"
+            "moh_bridge_sdver",
+            "the_bridge_ctf"
         ],
         "mp_el_mechili": [
             "mp_el_mechili_american",
-            "mp_el_mechili_british"
+            "mp_el_mechili_british",
+            "el_mechili_vehicles"
         ],
         "mp_sps_gas_arena_cod": [
             "mp_sps_sniper_arena_cod"
@@ -209,7 +212,8 @@
         ],
         "mp_abbey": [
             "abbey_b",
-            "mp_abbeydore"
+            "mp_abbeydore",
+            "dh_ctf_abbey"
         ],
         "mp_bazolles": [
             "mp_bazolles_british_final",
@@ -261,7 +265,8 @@
             "abbey_st.juste"
         ],
         "mp_adlerstein": [
-            "swat_adlerstein"
+            "swat_adlerstein",
+            "mp_uo_adlerstein"
         ],
         "street": [
             "streetfixed"
@@ -290,6 +295,89 @@
         ],
         "farm2": [
             "the_farmv2_maxawe"
+        ],
+        "bismarck_mtl": [
+            "bismarck_ge_mtl",
+            "dh_bismarck_ge_mtl"
+        ],
+        "lw_bellicourt": [
+            "ctf_bellicourt"
+        ],
+        "mp_brecourt": [
+            "ctf_brecourt"
+        ],
+        "ctf_bunkers_v3_day_us": [
+            "ctf_bunkers_v3_day_br",
+            "ctf_bunkers_v3_day_ru"
+        ],
+        "ctf_bunkers_v3_night_us": [
+            "ctf_bunkers_v3_night_br",
+            "ctf_bunkers_v3_night_ru"
+        ],
+        "mp_chateau": [
+            "ctf_chateau"
+        ],
+        "mp_ship": [
+            "ctf_ship"
+        ],
+        "mp_stalingrad": [
+            "ctf_stalingrad",
+            "dh_stalingrad_ctf"
+        ],
+        "mp_railyard": [
+            "dh_railyard_ctf",
+            "railyard_ctf"
+        ],
+        "tenchu": [
+            "dh_tenchu"
+        ],
+        "cs_train": [
+            "dh_train"
+        ],
+        "dh_football": [
+            "football"
+        ],
+        "mp_burgundy": [
+            "gfm_burgundy"
+        ],
+        "german_town": [
+            "gfm_german_town_hq"
+        ],
+        "isengard_helms2_mtl": [
+            "isengard_helms_mtl"
+        ],
+        "leap-of-faith": [
+            "leap-of-faith_hard"
+        ],
+        "lw_coliseumclash": [
+            "lw_coliseum_clash"
+        ],
+        "nev_templeofposeidonv2": [
+            "nev_templeofposeidon"
+        ],
+        "mp_dw_clans_titanic_day": [
+            "mp_dw_clans_titanic_winter"
+        ],
+        "mp_beach_final_beta": [
+            "mp_beach_winter"
+        ],
+        "mp_hollenberg": [
+            "mp_uo_hollenberg"
+        ],
+        "svt_xmas_v2": [
+            "svt_xmas"
+        ],
+        "ufa_island-jumper": [
+            "ufa_island-jumper_easy"
+        ],
+        "mp_rocket": [
+            "uo_rocket_ctf"
+        ],
+        "vikings_omaha": [
+            "uo_viks_omaha_v3"
+        ],
+        "dh_soccer": [
+            "soccer"
         ]
     }
 }
