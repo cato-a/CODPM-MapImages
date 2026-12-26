@@ -271,6 +271,25 @@
         ],
         "toybox_bloodbath": [
             "swat_toybox_bloodbath"
+        ],
+        "flan_miniharbor": [
+            "flan_miniharbor_maxawe"
+        ],
+        "mp_rust": [
+            "mp_rustv2maxawe",
+            "mp_rust_v16"
+        ],
+        "madly_house": [
+            "madly_housev2_maxawe"
+        ],
+        "mp_harbor": [
+            "mp_harbor_v12"
+        ],
+        "mp_aim": [
+            "sk_aim"
+        ],
+        "farm2": [
+            "the_farmv2_maxawe"
         ]
     }
 }
