@@ -43,16 +43,19 @@
             "mp_uo_carentan"
         ],
         "mp_dawnville": [
-            "mp_uo_dawnville"
+            "mp_uo_dawnville",
+            "bu_uo_dawnville"
         ],
         "mp_depot": [
-            "mp_uo_depot"
+            "mp_uo_depot",
+            "bu_uo_depot"
         ],
         "mp_hurtgen": [
             "mp_uo_hurtgen"
         ],
         "mp_powcamp": [
-            "mp_uo_powcamp"
+            "mp_uo_powcamp",
+            "bu_uo_powcamp"
         ],
         "sadrcity": [
             "mp_sadrcity",
@@ -192,6 +195,15 @@
         ],
         "st_eugene_final": [
             "st_eugene"
+        ],
+        "mp_uo_harbor": [
+            "bu_uo_harbor"
+        ],
+        "castle2": [
+            "castle"
+        ],
+        "dieville_3": [
+            "dieville"
         ]
     }
 }
