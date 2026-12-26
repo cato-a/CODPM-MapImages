@@ -142,7 +142,8 @@
             "nm_lazertag_maxawe"
         ],
         "sandboxx_mtl": [
-            "sandbox_mm"
+            "sandbox_mm",
+            "sandbox_mtl"
         ],
         "the_farm": [
             "the_farm_final"
@@ -254,6 +255,12 @@
         ],
         "nm_bash": [
             "swat_bash"
+        ],
+        "abbey_saint_juste_final": [
+            "abbey_st.juste"
+        ],
+        "mp_adlerstein": [
+            "swat_adlerstein"
         ]
     }
 }
