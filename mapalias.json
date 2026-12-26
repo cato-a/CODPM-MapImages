@@ -204,6 +204,23 @@
         ],
         "dieville_3": [
             "dieville"
+        ],
+        "mp_abbey": [
+            "abbey_b",
+            "mp_abbeydore"
+        ],
+        "mp_bazolles": [
+            "mp_bazolles_british_final",
+            "mp_bazolles_final"
+        ],
+        "mp_brawl": [
+            "mp_brawl2"
+        ],
+        "dawnville_winter": [
+            "mp_dawnville-winter"
+        ],
+        "mp_dniprov": [
+            "dniprov"
         ]
     }
 }
