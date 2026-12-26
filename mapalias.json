@@ -245,6 +245,15 @@
         ],
         "mp_swampv2": [
             "dcoy_swamp"
+        ],
+        "degaulle_beta3": [
+            "degaulle_beta2"
+        ],
+        "shadow": [
+            "shadow_maxawe"
+        ],
+        "nm_bash": [
+            "swat_bash"
         ]
     }
 }
