@@ -221,6 +221,30 @@
         ],
         "mp_dniprov": [
             "dniprov"
+        ],
+        "hedgrow2": [
+            "hedgrow_1.2"
+        ],
+        "mp_rural_rumble_d": [
+            "swat_rural_rumble_d"
+        ],
+        "mp_rural_rumble_n": [
+            "swat_rural_rumble_n"
+        ],
+        "mp_stcomedumont": [
+            "swat_stcomedumont"
+        ],
+        "mp_stemere-sd": [
+            "mp_stemere-tdm"
+        ],
+        "mp_streetwar": [
+            "mp_streetwar_b1"
+        ],
+        "mp_shackleford": [
+            "mp_shacklefordlf"
+        ],
+        "mp_swampv2": [
+            "dcoy_swamp"
         ]
     }
 }
