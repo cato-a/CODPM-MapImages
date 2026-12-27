@@ -219,7 +219,9 @@
         ],
         "mp_bazolles": [
             "mp_bazolles_british_final",
-            "mp_bazolles_final"
+            "mp_bazolles_final",
+            "gfm_bazolles_british_final",
+            "gfm_bazolles_final"
         ],
         "mp_brawl": [
             "mp_brawl2"
@@ -363,7 +365,9 @@
             "nev_templeofposeidon"
         ],
         "mp_dw_clans_titanic_day": [
-            "mp_dw_clans_titanic_winter"
+            "mp_dw_clans_titanic_winter",
+            "swat_dw_clans_titanic_day",
+            "swat_dw_clans_titanic_winter"
         ],
         "mp_beach_final_beta": [
             "mp_beach_winter"
@@ -406,6 +410,54 @@
         ],
         "mp_vacant": [
             "mp_vacant_am"
+        ],
+        "monopoly": [
+            "bs_monopoly"
+        ],
+        "mp_dw_clans_titanic_night": [
+            "swat_dw_clans_titanic_night"
+        ],
+        "viaduct_r2": [
+            "swat_viaduct"
+        ],
+        "backyard_rebellion": [
+            "swat_backyard_rebellion"
+        ],
+        "mp_uo_killhouse": [
+            "swat_killhouse2"
+        ],
+        "brecourt_winter": [
+            "brecourt_russian"
+        ],
+        "carcasson_final": [
+            "carcasson_ctf_final"
+        ],
+        "carentan_winter": [
+            "carentan_winter_am",
+            "carentan_winter_br",
+            "carentan_winter_ru"
+        ],
+        "nuenen": [
+            "ff56_nuenen_day",
+            "ff56_nuenen"
+        ],
+        "gfm_plaisance_du_gers_sommer_beta_2.2": [
+            "gfm_plaisance_du_gers_sommer_beta_2.0"
+        ],
+        "gfm_plaisance_du_gers_herbst_beta_2.2": [
+            "gfm_plaisance_du_gers_herbst_beta_2.0"
+        ],
+        "gfm_road_of_death_beta_2.2": [
+            "gfm_road_of_death_beta_2.0"
+        ],
+        "mp_amfreville": [
+            "gfm_amfreville"
+        ],
+        "mp_bellicourt_v1_1": [
+            "gfm_bellicourt_v1_1"
+        ],
+        "mp_merderet": [
+            "gfm_merderet"
         ]
     }
 }
