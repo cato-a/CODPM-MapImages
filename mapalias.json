@@ -530,6 +530,12 @@
         ],
         "mp_dw_clans_dust_3_deluxe": [
             "swat_dust3_deluxe_mp"
+        ],
+        "poker_table": [
+            "pokertable"
+        ],
+        "mp_subharbor_day": [
+            "subharbor"
         ]
     }
 }
