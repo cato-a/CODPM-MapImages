@@ -7,7 +7,8 @@
             "wawa_3daim_american",
             "wawa_3daim_british",
             "wawa_3daim_russian",
-            "mp_deathrun_3daim"
+            "mp_deathrun_3daim",
+            "swat_wawa_3daim"
         ],
         "fm_squishydeath": [
             "fm_squishydeath_easy",
@@ -62,7 +63,8 @@
         "sadrcity": [
             "mp_sadrcity",
             "sadr_city",
-            "rev_sadrcity_uo"
+            "rev_sadrcity_uo",
+            "swat_mp_sadrcity"
         ],
         "moh_stalingrad": [
             "moh_stalingrad_r"
@@ -110,7 +112,8 @@
             "mp_harbor(extreme)"
         ],
         "ramadi": [
-            "rev_ramadi_uo"
+            "rev_ramadi_uo",
+            "swat_ramadi"
         ],
         "ns_bunkercourt2": [
             "bunkercourt2_a_vs_g"
@@ -137,7 +140,8 @@
             "swat_cargo"
         ],
         "mp_valley_day_v3": [
-            "swat_valley_day_v3"
+            "swat_valley_day_v3",
+            "mp_valley_bas"
         ],
         "mp_valley_night_v3": [
             "swat_valley_night_v3"
@@ -288,7 +292,8 @@
         ],
         "mp_rust": [
             "mp_rustv2maxawe",
-            "mp_rust_v16"
+            "mp_rust_v16",
+            "swat_mp_rust"
         ],
         "madly_house": [
             "madly_housev2_maxawe"
@@ -307,7 +312,8 @@
             "dh_bismarck_ge_mtl"
         ],
         "lw_bellicourt": [
-            "ctf_bellicourt"
+            "ctf_bellicourt",
+            "bellicourt"
         ],
         "mp_brecourt": [
             "ctf_brecourt",
@@ -323,7 +329,8 @@
         ],
         "mp_chateau": [
             "ctf_chateau",
-            "lw_chateau"
+            "lw_chateau",
+            "pablo_chateau"
         ],
         "mp_ship": [
             "ctf_ship"
@@ -442,7 +449,8 @@
         ],
         "nuenen": [
             "ff56_nuenen_day",
-            "ff56_nuenen"
+            "ff56_nuenen",
+            "mp_nuenen"
         ],
         "gfm_plaisance_du_gers_sommer_beta_2.2": [
             "gfm_plaisance_du_gers_sommer_beta_2.0"
@@ -474,6 +482,54 @@
         ],
         "mp_deathrun_portalv2": [
             "mp_deathrun_portal"
+        ],
+        "mp_maaloy_final": [
+            "mp_maaloy_2"
+        ],
+        "mp_uo_dufresne_winter": [
+            "dufresne_winter_final"
+        ],
+        "mp_uo_frontline3": [
+            "mp_uo_frontline"
+        ],
+        "mp_uo_vitebsk_final": [
+            "mp_uo_vitebsk_beta1"
+        ],
+        "cage_match": [
+            "swat_cage_match"
+        ],
+        "dob_nuketown": [
+            "swat_dob_nuketown"
+        ],
+        "indy_park": [
+            "swat_indy_park"
+        ],
+        "infiltration": [
+            "swat_infiltration"
+        ],
+        "cs_office": [
+            "swat_cs_office"
+        ],
+        "ratsdining": [
+            "swat_ratsdining"
+        ],
+        "ratskitchen": [
+            "swat_ratskitchen"
+        ],
+        "zh_king": [
+            "swat_zh_king"
+        ],
+        "bentys-place": [
+            "bentysplace"
+        ],
+        "mp_eisberg": [
+            "eisberg"
+        ],
+        "bsd_glassattack_v2": [
+            "glassattack"
+        ],
+        "mp_dw_clans_dust_3_deluxe": [
+            "swat_dust3_deluxe_mp"
         ]
     }
 }
