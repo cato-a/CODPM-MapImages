@@ -6,7 +6,8 @@
         "wawa_3daim": [
             "wawa_3daim_american",
             "wawa_3daim_british",
-            "wawa_3daim_russian"
+            "wawa_3daim_russian",
+            "mp_deathrun_3daim"
         ],
         "fm_squishydeath": [
             "fm_squishydeath_easy",
@@ -227,7 +228,8 @@
             "mp_brawl2"
         ],
         "dawnville_winter": [
-            "mp_dawnville-winter"
+            "mp_dawnville-winter",
+            "mp_bbc_dawnville"
         ],
         "mp_dniprov": [
             "dniprov"
@@ -412,7 +414,8 @@
             "mp_vacant_am"
         ],
         "monopoly": [
-            "bs_monopoly"
+            "bs_monopoly",
+            "monopolyy"
         ],
         "mp_dw_clans_titanic_night": [
             "swat_dw_clans_titanic_night"
@@ -453,11 +456,24 @@
         "mp_amfreville": [
             "gfm_amfreville"
         ],
-        "mp_bellicourt_v1_1": [
-            "gfm_bellicourt_v1_1"
+        "mp_bellicourt": [
+            "gfm_bellicourt_v1_1",
+            "mp_bellicourt_v1_1"
         ],
         "mp_merderet": [
             "gfm_merderet"
+        ],
+        "juno_beach_2": [
+            "juno_beach_2_beta"
+        ],
+        "minister": [
+            "lw_minister"
+        ],
+        "mp_italy": [
+            "mp_bbc_italy"
+        ],
+        "mp_deathrun_portalv2": [
+            "mp_deathrun_portal"
         ]
     }
 }
