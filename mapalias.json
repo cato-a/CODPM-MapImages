@@ -44,7 +44,8 @@
         ],
         "mp_dawnville": [
             "mp_uo_dawnville",
-            "bu_uo_dawnville"
+            "bu_uo_dawnville",
+            "lw_dawnville"
         ],
         "mp_depot": [
             "mp_uo_depot",
@@ -124,8 +125,9 @@
             "mp_amberville",
             "mp_uo_amberville_2"
         ],
-        "mp_bunkermay_d": [
-            "swat_bunkermay_d"
+        "mp_bunkermay": [
+            "swat_bunkermay_d",
+            "mp_bunkermay_d"
         ],
         "mp_bunkermay_n": [
             "swat_bunkermay_n"
@@ -304,7 +306,8 @@
             "ctf_bellicourt"
         ],
         "mp_brecourt": [
-            "ctf_brecourt"
+            "ctf_brecourt",
+            "lw_brecourt"
         ],
         "ctf_bunkers_v3_day_us": [
             "ctf_bunkers_v3_day_br",
@@ -315,18 +318,22 @@
             "ctf_bunkers_v3_night_ru"
         ],
         "mp_chateau": [
-            "ctf_chateau"
+            "ctf_chateau",
+            "lw_chateau"
         ],
         "mp_ship": [
             "ctf_ship"
         ],
         "mp_stalingrad": [
             "ctf_stalingrad",
-            "dh_stalingrad_ctf"
+            "dh_stalingrad_ctf",
+            "stalingrad",
+            "lw_stalingrad"
         ],
         "mp_railyard": [
             "dh_railyard_ctf",
-            "railyard_ctf"
+            "railyard_ctf",
+            "lw_railyard"
         ],
         "tenchu": [
             "dh_tenchu"
@@ -378,6 +385,27 @@
         ],
         "dh_soccer": [
             "soccer"
+        ],
+        "ctf_bazolles": [
+            "lw_bazolles"
+        ],
+        "ctf_nuenen": [
+            "lw_nuenen"
+        ],
+        "remagen": [
+            "remagen_v1.1"
+        ],
+        "rats": [
+            "de_rats"
+        ],
+        "ville": [
+            "le_ville"
+        ],
+        "mp_priory": [
+            "mp_priory2"
+        ],
+        "mp_vacant": [
+            "mp_vacant_am"
         ]
     }
 }
