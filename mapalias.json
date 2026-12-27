@@ -531,11 +531,12 @@
         "mp_dw_clans_dust_3_deluxe": [
             "swat_dust3_deluxe_mp"
         ],
-        "poker_table": [
-            "pokertable"
+        "storm_force_2_uo": [
+            "gfm_storm_force_2_hq"
         ],
-        "mp_subharbor_day": [
-            "subharbor"
+        "mp_austria": [
+            "mp_austria_final",
+            "mp_austria_beta"
         ]
     }
 }
