@@ -54,7 +54,9 @@
             "bu_uo_depot"
         ],
         "mp_hurtgen": [
-            "mp_uo_hurtgen"
+            "mp_uo_hurtgen",
+            "mp_hurtgen_base",
+            "mp_hurtgen_ba"
         ],
         "mp_powcamp": [
             "mp_uo_powcamp",
@@ -79,7 +81,8 @@
             "uo_pavlov_ctf"
         ],
         "mp_neuville": [
-            "uo_neuville_ctf"
+            "uo_neuville_ctf",
+            "mp_neuville_bas_z"
         ],
         "mp_tigertown": [
             "uo_tigertown_ctf"
@@ -537,6 +540,12 @@
         "mp_austria": [
             "mp_austria_final",
             "mp_austria_beta"
+        ],
+        "mp_kursk_winter": [
+            "mp_kursk_wint3r"
+        ],
+        "ba_narichino16": [
+            "mp_narichino17_sm"
         ]
     }
 }
