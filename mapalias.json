@@ -154,7 +154,8 @@
         ],
         "sandboxx_mtl": [
             "sandbox_mm",
-            "sandbox_mtl"
+            "sandbox_mtl",
+            "sandbox2_mtl"
         ],
         "the_farm": [
             "the_farm_final",
@@ -633,6 +634,9 @@
         ],
         "dojo": [
             "russian_dojo"
+        ],
+        "saint_maur_final": [
+            "saint_maur_final_uo"
         ]
     }
 }
