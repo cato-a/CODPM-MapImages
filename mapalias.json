@@ -223,7 +223,8 @@
         "mp_abbey": [
             "abbey_b",
             "mp_abbeydore",
-            "dh_ctf_abbey"
+            "dh_ctf_abbey",
+            "ff56_abbey"
         ],
         "mp_bazolles": [
             "mp_bazolles_british_final",
@@ -232,7 +233,8 @@
             "gfm_bazolles_final"
         ],
         "mp_brawl": [
-            "mp_brawl2"
+            "mp_brawl2",
+            "ff56_brawl"
         ],
         "dawnville_winter": [
             "mp_dawnville-winter",
@@ -546,6 +548,31 @@
         ],
         "ba_narichino16": [
             "mp_narichino17_sm"
+        ],
+        "badbreizh": [
+            "cls_badbreizh"
+        ],
+        "muerenville1.1": [
+            "muerenville_lite"
+        ],
+        "nwg_foytan": [
+            "nwg_foytan_2"
+        ],
+        "uo_flak88": [
+            "uo_flak88_mario"
+        ],
+        "avalanche_beta": [
+            "ff56_avalanche"
+        ],
+        "bonneville": [
+            "ff56_bonneville"
+        ],
+        "hob_bordertown": [
+            "ff56_bordertown2",
+            "ff56_bordertown"
+        ],
+        "mp_canal": [
+            "ff56_canal"
         ]
     }
 }
