@@ -322,7 +322,8 @@
         ],
         "mp_brecourt": [
             "ctf_brecourt",
-            "lw_brecourt"
+            "lw_brecourt",
+            "mp_brecourt_uo"
         ],
         "ctf_bunkers_v3_day_us": [
             "ctf_bunkers_v3_day_br",
@@ -335,7 +336,9 @@
         "mp_chateau": [
             "ctf_chateau",
             "lw_chateau",
-            "pablo_chateau"
+            "pablo_chateau",
+            "mp_chateau_ru",
+            "mp_chateau_ru2"
         ],
         "mp_ship": [
             "ctf_ship"
@@ -361,7 +364,8 @@
             "football"
         ],
         "mp_burgundy": [
-            "gfm_burgundy"
+            "gfm_burgundy",
+            "mp_burgundy_ld"
         ],
         "german_town": [
             "gfm_german_town_hq"
@@ -383,8 +387,9 @@
             "swat_dw_clans_titanic_day",
             "swat_dw_clans_titanic_winter"
         ],
-        "mp_beach_final_beta": [
-            "mp_beach_winter"
+        "mp_beach_final": [
+            "mp_beach_winter",
+            "mp_beach_final_beta"
         ],
         "mp_hollenberg": [
             "mp_uo_hollenberg"
@@ -573,6 +578,35 @@
         ],
         "mp_canal": [
             "ff56_canal"
+        ],
+        "hq_standoff": [
+            "hq_standoff_1"
+        ],
+        "hq_town17": [
+            "hq_town16",
+            "hq_town17_1",
+            "hq_town17_2"
+        ],
+        "arkov": [
+            "mp_arkov"
+        ],
+        "mp_cobra": [
+            "swat_mp_cobra"
+        ],
+        "mp_edgeofnowhere": [
+            "swat_edgeofnowhere"
+        ],
+        "kalsingrad": [
+            "mp_kalsingrad_final"
+        ],
+        "mp_kursk": [
+            "kursk_lite"
+        ],
+        "mp_bellicourt_night_fix": [
+            "gfm_bellicourt_night_fix"
+        ],
+        "mp_bouillon": [
+            "mp_bouillon_f"
         ]
     }
 }
