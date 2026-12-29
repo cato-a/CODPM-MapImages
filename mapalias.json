@@ -42,7 +42,8 @@
             "jm_caramba_hard"
         ],
         "mp_carentan": [
-            "mp_uo_carentan"
+            "mp_uo_carentan",
+            "ctf_carentan"
         ],
         "mp_dawnville": [
             "mp_uo_dawnville",
@@ -306,7 +307,9 @@
             "madly_housev2_maxawe"
         ],
         "mp_harbor": [
-            "mp_harbor_v12"
+            "mp_harbor_v12",
+            "ctf_harbor",
+            "dsr_harbor"
         ],
         "mp_aim": [
             "sk_aim"
@@ -340,7 +343,9 @@
             "lw_chateau",
             "pablo_chateau",
             "mp_chateau_ru",
-            "mp_chateau_ru2"
+            "mp_chateau_ru2",
+            "dsr_chateau",
+            "dsr_chateau_usa"
         ],
         "mp_ship": [
             "ctf_ship"
@@ -448,10 +453,12 @@
         ],
         "mp_uo_killhouse": [
             "swat_killhouse2",
-            "mp_uo_killhouse2"
+            "mp_uo_killhouse2",
+            "emp_uo_killhouse"
         ],
         "brecourt_winter": [
-            "brecourt_russian"
+            "brecourt_russian",
+            "ctf_brecourt_winter"
         ],
         "carcasson_final": [
             "carcasson_ctf_final"
@@ -483,7 +490,8 @@
             "mp_bellicourt_v1_1"
         ],
         "mp_merderet": [
-            "gfm_merderet"
+            "gfm_merderet",
+            "ff56_merderet"
         ],
         "juno_beach_2": [
             "juno_beach_2_beta"
@@ -522,7 +530,8 @@
             "swat_infiltration"
         ],
         "cs_office": [
-            "swat_cs_office"
+            "swat_cs_office",
+            "dsr_office"
         ],
         "ratsdining": [
             "swat_ratsdining"
@@ -655,6 +664,46 @@
         ],
         "mp_bocage": [
             "bas_bocage_beta"
+        ],
+        "b50_complex": [
+            "b50_railyardcomplex"
+        ],
+        "mp_pegasusday": [
+            "ctf_pegasusday_beta",
+            "ff56_pegasusday"
+        ],
+        "destroyed_city_bas": [
+            "destroyed_city_hq"
+        ],
+        "de_dust2_ld": [
+            "swat_de_dust02"
+        ],
+        "mp_container": [
+            "ff56_container"
+        ],
+        "desert_ruins": [
+            "ff56_desert_ruins"
+        ],
+        "old_city": [
+            "ff56_old_city"
+        ],
+        "mp_pegasusnight": [
+            "ff56_pegasusnight"
+        ],
+        "ff56_pegasus_bridge": [
+            "ff56_pegasus_bridge_uo"
+        ],
+        "mp_uo_redoktober": [
+            "ff56_redoktober"
+        ],
+        "ff56_rocket": [
+            "ff56_rocket_n"
+        ],
+        "mp_uo_slovak_beta1": [
+            "ff56_slovak"
+        ],
+        "winterambush": [
+            "ff56_winterambush"
         ]
     }
 }
