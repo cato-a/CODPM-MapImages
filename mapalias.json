@@ -193,7 +193,8 @@
         ],
         "mp_offensive": [
             "uo_offensive",
-            "gfm_offensive"
+            "gfm_offensive",
+            "mp_offensive_ld"
         ],
         "the_bridge": [
             "moh_bridge_sdver",
@@ -326,7 +327,8 @@
         "mp_harbor": [
             "mp_harbor_v12",
             "ctf_harbor",
-            "dsr_harbor"
+            "dsr_harbor",
+            "mp_harbor_freeride"
         ],
         "mp_aim": [
             "sk_aim",
@@ -378,7 +380,8 @@
         "mp_railyard": [
             "dh_railyard_ctf",
             "railyard_ctf",
-            "lw_railyard"
+            "lw_railyard",
+            "mp_railyard_freeride"
         ],
         "tenchu": [
             "dh_tenchu"
@@ -551,8 +554,9 @@
         "indy_park": [
             "swat_indy_park"
         ],
-        "infiltration": [
-            "swat_infiltration"
+        "mp_infiltration": [
+            "swat_infiltration",
+            "infiltration"
         ],
         "cs_office": [
             "swat_cs_office",
@@ -634,7 +638,8 @@
             "arkov_art"
         ],
         "mp_cobra": [
-            "swat_mp_cobra"
+            "swat_mp_cobra",
+            "mp_cobra2"
         ],
         "mp_edgeofnowhere": [
             "swat_edgeofnowhere"
@@ -701,7 +706,8 @@
         ],
         "mp_pegasusday": [
             "ctf_pegasusday_beta",
-            "ff56_pegasusday"
+            "ff56_pegasusday",
+            "mp_pegasusday_u1"
         ],
         "destroyed_city_bas": [
             "destroyed_city_hq"
@@ -828,7 +834,8 @@
         ],
         "mp_neuville-winter": [
             "gfm_neuville-winter",
-            "gfm_snowville"
+            "gfm_snowville",
+            "mp_neuville_snovvy"
         ],
         "mp_ni_v1.0": [
             "gfm_ni_v1.0"
@@ -1009,6 +1016,36 @@
             "hq_basiltown_11",
             "hq_basiltown_12",
             "hq_basiltown_13"
+        ],
+        "mp_cauquigny": [
+            "gfm_cauquigny"
+        ],
+        "mp_faceoff": [
+            "faceoff"
+        ],
+        "grunt2_final": [
+            "mp_grunt_race"
+        ],
+        "mp_monastere": [
+            "mp_monastereavsg"
+        ],
+        "mp_noville": [
+            "mp_noville_2"
+        ],
+        "mp_novoutpost": [
+            "mp_novoutpost2"
+        ],
+        "mp_plateau_b3": [
+            "mp_plateau_nt"
+        ],
+        "mp_skirmish": [
+            "mp_skirmish_beta"
+        ],
+        "mp_taormina": [
+            "mp_taormina17_z"
+        ],
+        "mp_gpb_winterdeuvsami": [
+            "mp_gpb_winterdeuvsrus"
         ]
     }
 }
