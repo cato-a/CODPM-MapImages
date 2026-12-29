@@ -225,7 +225,8 @@
             "abbey_b",
             "mp_abbeydore",
             "dh_ctf_abbey",
-            "ff56_abbey"
+            "ff56_abbey",
+            "force316_abbey"
         ],
         "mp_bazolles": [
             "mp_bazolles_british_final",
@@ -402,7 +403,8 @@
             "ufa_island-jumper_easy"
         ],
         "mp_rocket": [
-            "uo_rocket_ctf"
+            "uo_rocket_ctf",
+            "bas_rocket_beta"
         ],
         "vikings_omaha": [
             "uo_viks_omaha_v3"
@@ -590,7 +592,8 @@
             "hq_town17_2"
         ],
         "arkov": [
-            "mp_arkov"
+            "mp_arkov",
+            "arkov_art"
         ],
         "mp_cobra": [
             "swat_mp_cobra"
@@ -637,6 +640,21 @@
         ],
         "saint_maur_final": [
             "saint_maur_final_uo"
+        ],
+        "brest": [
+            "brestassault"
+        ],
+        "smallville_final": [
+            "chk_smallville_final"
+        ],
+        "hotchkiss_office": [
+            "hotchkiss_2026"
+        ],
+        "stalingrad_line_of_fire2": [
+            "stalingrad_line_of_fire_v1.1"
+        ],
+        "mp_bocage": [
+            "bas_bocage_beta"
         ]
     }
 }
