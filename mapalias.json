@@ -897,10 +897,95 @@
         "hq_crash": [
             "hq_crash_2",
             "hq_crash_3",
-            "hq_crash_4"
+            "hq_crash_4",
+            "hq_crash1"
         ],
         "hq_crucible": [
-            "hq_crucible_1"
+            "hq_crucible_1",
+            "hq_crucible_3",
+            "hq_crucible_4",
+            "hq_crucible_5",
+            "hq_crucible_6",
+            "hq_crucible_7",
+            "hq_crucible_8"
+        ],
+        "hq_desert_battery": [
+            "hq_desert_battery_2",
+            "hq_desert_battery_3",
+            "hq_desert_battery_4"
+        ],
+        "hq_destroyed_city_redux": [
+            "bas_destroyed_city_redux_2",
+            "hq_destroyed_city_redux_1",
+            "hq_destroyed_city_redux_2",
+            "hq_destroyed_city_redux_3",
+            "hq_destroyed_city_redux_4",
+            "hq_destroyed_city_redux_5"
+        ],
+        "hq_downfall": [
+            "hq_downfall_1",
+            "hq_downfall_2"
+        ],
+        "hq_downpour": [
+            "hq_downpour_2"
+        ],
+        "hq_glider": [
+            "hq_glider_1",
+            "hq_glider_2",
+            "hq_glider_3"
+        ],
+        "hq_islandtown": [
+            "hq_islandtown_1",
+            "hq_islandtown_2",
+            "hq_islandtown_3",
+            "hq_islandtown_4",
+            "hq_islandtown_6",
+            "hq_islandtown_7",
+            "hq_islandtown_8"
+        ],
+        "hq_kon": [
+            "hq_kon_1"
+        ],
+        "hq_med_town_2": [
+            "hq_med_town_3",
+            "hq_med_town_4",
+            "hq_med_town_5",
+            "hq_med_town_6"
+        ],
+        "hq_moscow": [
+            "hq_moscow_1"
+        ],
+        "hq_overgrowth": [
+            "hq_overgrowth_1",
+            "hq_overgrowth_2",
+            "hq_overgrowth_3"
+        ],
+        "hq_remagen_4": [
+            "hq_remagen_2",
+            "hq_remagen_3"
+        ],
+        "hq_suburban": [
+            "hq_suburban_1",
+            "hq_suburban_2",
+            "hq_suburban_3"
+        ],
+        "icehollow": [
+            "icehollow_beta"
+        ],
+        "mp_carentan_night": [
+            "lw_carentan_night"
+        ],
+        "kellys_heroes": [
+            "lw_kellys_heroes"
+        ],
+        "mp_prison": [
+            "lw_prison_yard_2"
+        ],
+        "swat_mp_scrapyard": [
+            "lw_scrapyard"
+        ],
+        "mp_dob_firefight": [
+            "mp_az_firefight"
         ]
     }
 }
