@@ -986,6 +986,29 @@
         ],
         "mp_dob_firefight": [
             "mp_az_firefight"
+        ],
+        "quarantine": [
+            "gfm_quarantine"
+        ],
+        "hq_overlord": [
+            "hq_overlord_1",
+            "hq_overlord_2",
+            "hq_overlord_3",
+            "hq_overlord_4",
+            "hq_overlord_5"
+        ],
+        "hq_basiltown_2": [
+            "hq_basiltown_3",
+            "hq_basiltown_4",
+            "hq_basiltown_5",
+            "hq_basiltown_6",
+            "hq_basiltown_7",
+            "hq_basiltown_8",
+            "hq_basiltown_9",
+            "hq_basiltown_10",
+            "hq_basiltown_11",
+            "hq_basiltown_12",
+            "hq_basiltown_13"
         ]
     }
 }
