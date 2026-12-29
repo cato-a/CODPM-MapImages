@@ -444,7 +444,8 @@
             "swat_backyard_rebellion"
         ],
         "mp_uo_killhouse": [
-            "swat_killhouse2"
+            "swat_killhouse2",
+            "mp_uo_killhouse2"
         ],
         "brecourt_winter": [
             "brecourt_russian"
@@ -607,6 +608,31 @@
         ],
         "mp_bouillon": [
             "mp_bouillon_f"
+        ],
+        "poker_table": [
+            "pokertable"
+        ],
+        "mp_subharbor_day": [
+            "subharbor",
+            "mp_subharbor_ctf"
+        ],
+        "mp_sainteny_v1": [
+            "mp_sainteny_b2"
+        ],
+        "mp_ouistreham": [
+            "mp_uo_ouistreham_2"
+        ],
+        "mp_samsite": [
+            "mp_uo_samsite"
+        ],
+        "mp_varaville": [
+            "mp_uo_varaville"
+        ],
+        "portfolio": [
+            "portfolio_fixed"
+        ],
+        "dojo": [
+            "russian_dojo"
         ]
     }
 }
