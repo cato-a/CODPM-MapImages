@@ -734,7 +734,8 @@
             "ff56_slovak"
         ],
         "winterambush": [
-            "ff56_winterambush"
+            "ff56_winterambush",
+            "gfm_winterambush_hq"
         ],
         "le_gorges": [
             "gfm_le_gorges"
@@ -861,6 +862,45 @@
         ],
         "gfm_the_last_days": [
             "gfm_the_last_days_v1"
+        ],
+        "german_hideout": [
+            "gfm_german_hideout"
+        ],
+        "vasica": [
+            "gfm_vasica"
+        ],
+        "viaduct": [
+            "gfm_viaduct"
+        ],
+        "mp_vierville_night": [
+            "gfm_vierville"
+        ],
+        "mp_warsaw": [
+            "gfm_warsaw"
+        ],
+        "mp_westwall": [
+            "gfm_westwall_ru"
+        ],
+        "mp_wilsum": [
+            "gfm_wilsum"
+        ],
+        "mp_wolfsquare_final": [
+            "gfm_wolfsquare"
+        ],
+        "gg_cuckmini": [
+            "gg_cuckmini_1",
+            "gg_cuckmini_3"
+        ],
+        "grandfroid": [
+            "gfm_grandfroid"
+        ],
+        "hq_crash": [
+            "hq_crash_2",
+            "hq_crash_3",
+            "hq_crash_4"
+        ],
+        "hq_crucible": [
+            "hq_crucible_1"
         ]
     }
 }
