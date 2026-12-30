@@ -286,7 +286,8 @@
             "dcoy_swamp"
         ],
         "degaulle_beta3": [
-            "degaulle_beta2"
+            "degaulle_beta2",
+            "degaulle_beta"
         ],
         "shadow": [
             "shadow_maxawe"
@@ -1046,6 +1047,47 @@
         ],
         "mp_gpb_winterdeuvsami": [
             "mp_gpb_winterdeuvsrus"
+        ],
+        "1vs1": [
+            "1vs1_brittish",
+            "1vs1_american",
+            "1vs1_russian"
+        ],
+        "ff56_mud_city_night": [
+            "ac_mud_night_uo"
+        ],
+        "armorgeddon_final": [
+            "armorgeddon_beta3"
+        ],
+        "asw": [
+            "gfm_asw"
+        ],
+        "bayville": [
+            "bayville_russian"
+        ],
+        "claireville_dam_f": [
+            "mp_sps_claireville_dam_cod"
+        ],
+        "corpsiege_uo": [
+            "corpsiege_swat"
+        ],
+        "cybatownv08": [
+            "cybatown_ru"
+        ],
+        "dob_rats": [
+            "dob_rats_fixed"
+        ],
+        "druckkammernfinal": [
+            "druckkammern"
+        ],
+        "mp_berlin": [
+            "dr_berlin"
+        ],
+        "fu_talibanhunter_v1_2": [
+            "fu_talibanhunter"
+        ],
+        "108_sf_ru": [
+            "108_sous_faye"
         ]
     }
 }
