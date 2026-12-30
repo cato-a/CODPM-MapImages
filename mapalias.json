@@ -74,7 +74,8 @@
             "swat_mp_sadrcity"
         ],
         "moh_stalingrad": [
-            "moh_stalingrad_r"
+            "moh_stalingrad_r",
+            "moh_stalingrad_b1"
         ],
         "moh_stalingrad_n": [
             "moh_stalingrad_rn"
@@ -187,7 +188,8 @@
             "mohsh_berlin_am",
             "mohsh_berlin_bri",
             "mohsh_berlin_rus",
-            "gfm_mohsh_berlin_ru"
+            "gfm_mohsh_berlin_ru",
+            "mohsh_berlin_beta_v2"
         ],
         "mp_thunderville": [
             "swat_thunderville",
@@ -205,7 +207,8 @@
         ],
         "the_bridge": [
             "moh_bridge_sdver",
-            "the_bridge_ctf"
+            "the_bridge_ctf",
+            "moh_bridge_beta"
         ],
         "mp_el_mechili": [
             "mp_el_mechili_american",
@@ -248,13 +251,16 @@
             "ff56_abbey",
             "force316_abbey",
             "gfm_force316_abbey",
-            "gfm_abbey"
+            "gfm_abbey",
+            "mp_abbeydore_ru",
+            "mp_abbey_r"
         ],
         "mp_bazolles": [
             "mp_bazolles_british_final",
             "mp_bazolles_final",
             "gfm_bazolles_british_final",
-            "gfm_bazolles_final"
+            "gfm_bazolles_final",
+            "mp_bazolles_british"
         ],
         "mp_brawl": [
             "mp_brawl2",
@@ -311,7 +317,9 @@
             "swat_adlerstein",
             "mp_uo_adlerstein",
             "gfm_adlerstein2",
-            "gfm_adlerstein"
+            "gfm_adlerstein",
+            "mp_adlerstein_beta",
+            "mp_adlerstein_ru"
         ],
         "street": [
             "streetfixed"
@@ -332,7 +340,8 @@
             "swat_mp_rust"
         ],
         "madly_house": [
-            "madly_housev2_maxawe"
+            "madly_housev2_maxawe",
+            "madly_house_ru"
         ],
         "mp_harbor": [
             "mp_harbor_v12",
@@ -432,7 +441,8 @@
         "mp_beach_final": [
             "mp_beach_winter",
             "mp_beach_final_beta",
-            "beach_uo"
+            "beach_uo",
+            "mp_beach"
         ],
         "mp_hollenberg": [
             "mp_uo_hollenberg",
@@ -477,7 +487,8 @@
         ],
         "monopoly": [
             "bs_monopoly",
-            "monopolyy"
+            "monopolyy",
+            "monopoly_ru"
         ],
         "mp_dw_clans_titanic_night": [
             "swat_dw_clans_titanic_night"
@@ -511,7 +522,8 @@
             "ff56_nuenen_day",
             "ff56_nuenen",
             "mp_nuenen",
-            "gfm_nuenen_hq"
+            "gfm_nuenen_hq",
+            "lw_nuenen_ctf"
         ],
         "gfm_plaisance_du_gers_sommer_beta_2.2": [
             "gfm_plaisance_du_gers_sommer_beta_2.0"
@@ -527,7 +539,8 @@
         ],
         "mp_bellicourt": [
             "gfm_bellicourt_v1_1",
-            "mp_bellicourt_v1_1"
+            "mp_bellicourt_v1_1",
+            "mp_bellicourt_ru"
         ],
         "mp_merderet": [
             "gfm_merderet",
@@ -536,8 +549,9 @@
         "juno_beach_2": [
             "juno_beach_2_beta"
         ],
-        "minister": [
-            "lw_minister"
+        "minister_final": [
+            "lw_minister",
+            "minister"
         ],
         "mp_italy": [
             "mp_bbc_italy",
@@ -792,8 +806,9 @@
         "mp_belfort": [
             "gfm_belfort_br"
         ],
-        "gfm_bessonies": [
-            "gfm_bessonies_v1.1"
+        "mp_bessonies": [
+            "gfm_bessonies_v1.1",
+            "gfm_bessonies"
         ],
         "casa_de_austin": [
             "gfm_casa_de_austin",
@@ -1269,7 +1284,8 @@
             "creteuobeta"
         ],
         "mp_uo_benouville": [
-            "ctf_benouville_ru"
+            "ctf_benouville_ru",
+            "mp_benouville"
         ],
         "deadmansland2_mtl": [
             "deadmansland2_sd_mtl"
@@ -1384,6 +1400,67 @@
         ],
         "mp_kharkov": [
             "kharkov_sd"
+        ],
+        "lw_lemontown_rip": [
+            "lemontown_ru",
+            "lw_lemontown2",
+            "lw_lemontown",
+            "lw_lemontown_ru"
+        ],
+        "lolv3": [
+            "lolv4"
+        ],
+        "lw_damaucamp": [
+            "lw_damaucamp_ru"
+        ],
+        "madmax_italy": [
+            "madmax_italy_r"
+        ],
+        "mapperstown": [
+            "mapperstown2_ru",
+            "gfm_mapperstown",
+            "mapperstown_ru"
+        ],
+        "marktplatz": [
+            "marktplatz_hq",
+            "marktplatz_rip",
+            "marktplatz_ru"
+        ],
+        "mash_lib": [
+            "mash_lib_r"
+        ],
+        "micewars_fritz_v1": [
+            "micewars_ru"
+        ],
+        "mp_mikecod3": [
+            "mikecod3_sd"
+        ],
+        "minas_morgul_mtl": [
+            "minas_morgul2_mtl"
+        ],
+        "modern_shit": [
+            "modern_shit_sd"
+        ],
+        "lost_patrol_2": [
+            "mp_lost_patrol"
+        ],
+        "mp_african_slaughter_v1": [
+            "fg_african_slaughter"
+        ],
+        "mp_alamo": [
+            "mp_alamo_ru"
+        ],
+        "mp_alypenia": [
+            "mp_alypenia_fire"
+        ],
+        "mp_arnhem": [
+            "mp_arnhem_ru"
+        ],
+        "mp_basra": [
+            "basrah"
+        ],
+        "mp_beach_night_final": [
+            "mp_beach_night"
         ]
     }
 }
