@@ -43,7 +43,10 @@
         ],
         "mp_carentan": [
             "mp_uo_carentan",
-            "ctf_carentan"
+            "ctf_carentan",
+            "dr_karen_br",
+            "dr_karen_ru",
+            "dr_karen"
         ],
         "mp_dawnville": [
             "mp_uo_dawnville",
@@ -88,7 +91,8 @@
         ],
         "mp_tigertown": [
             "uo_tigertown_ctf",
-            "gfm_tigertown_br"
+            "gfm_tigertown_br",
+            "gfm_tigertown_"
         ],
         "fun_iceworld": [
             "fun_iceworld_am",
@@ -151,7 +155,8 @@
         ],
         "mp_valley_day_v3": [
             "swat_valley_day_v3",
-            "mp_valley_bas"
+            "mp_valley_bas",
+            "esa_valley_day"
         ],
         "mp_valley_night_v3": [
             "swat_valley_night_v3"
@@ -264,7 +269,8 @@
         ],
         "hedgrow2": [
             "hedgrow_1.2",
-            "gfm_hedgrow_1.2"
+            "gfm_hedgrow_1.2",
+            "hedgrow"
         ],
         "mp_rural_rumble_d": [
             "swat_rural_rumble_d"
@@ -403,7 +409,8 @@
         ],
         "german_town": [
             "gfm_german_town_hq",
-            "gfm_german_town"
+            "gfm_german_town",
+            "gfm_german_town_2"
         ],
         "isengard_helms2_mtl": [
             "isengard_helms_mtl"
@@ -533,7 +540,8 @@
             "lw_minister"
         ],
         "mp_italy": [
-            "mp_bbc_italy"
+            "mp_bbc_italy",
+            "dr_italy"
         ],
         "mp_deathrun_portalv2": [
             "mp_deathrun_portal"
@@ -584,7 +592,9 @@
             "bentysplace"
         ],
         "mp_eisberg": [
-            "eisberg"
+            "eisberg",
+            "hh_eisberg2",
+            "hh_eisberg"
         ],
         "bsd_glassattack_v2": [
             "glassattack"
@@ -655,7 +665,8 @@
             "swat_edgeofnowhere"
         ],
         "kalsingrad": [
-            "mp_kalsingrad_final"
+            "mp_kalsingrad_final",
+            "kalsingrad_sd"
         ],
         "mp_kursk": [
             "kursk_lite"
@@ -807,7 +818,8 @@
             "gfm_donner"
         ],
         "dufresne_final": [
-            "gfm_dufresne_final"
+            "gfm_dufresne_final",
+            "dufresne"
         ],
         "mp_field": [
             "gfm_field_2"
@@ -885,7 +897,8 @@
             "gfm_the_last_days_v1"
         ],
         "german_hideout": [
-            "gfm_german_hideout"
+            "gfm_german_hideout",
+            "german_hideout_ru"
         ],
         "vasica": [
             "gfm_vasica"
@@ -971,7 +984,8 @@
             "hq_med_town_3",
             "hq_med_town_4",
             "hq_med_town_5",
-            "hq_med_town_6"
+            "hq_med_town_6",
+            "hq_med_town_7"
         ],
         "hq_moscow": [
             "hq_moscow_1"
@@ -1032,7 +1046,8 @@
             "hq_basiltown_13"
         ],
         "mp_cauquigny": [
-            "gfm_cauquigny"
+            "gfm_cauquigny",
+            "gfm_cauquigny_ru"
         ],
         "mp_faceoff": [
             "faceoff"
@@ -1267,6 +1282,108 @@
         ],
         "dm_aztec": [
             "dm_aztec_old"
+        ],
+        "mp_streets": [
+            "dr_streets"
+        ],
+        "village": [
+            "dr_village"
+        ],
+        "dumount_beta_8": [
+            "dumount_hq"
+        ],
+        "durkadurka_ru": [
+            "durkadurka"
+        ],
+        "dust2_final": [
+            "dust2_rip",
+            "dust2_ru"
+        ],
+        "egypt": [
+            "egypt_ru"
+        ],
+        "eineliebe": [
+            "eineliebe_ru"
+        ],
+        "eldridge": [
+            "eldridge_ru"
+        ],
+        "elympics_ctfarena2": [
+            "elympics_ru"
+        ],
+        "enigma": [
+            "enigma_ru"
+        ],
+        "hob_enterrez_tdm": [
+            "enterrez_sd"
+        ],
+        "ephyra": [
+            "ephyra.bsp"
+        ],
+        "mp_trainingendsnow": [
+            "esa_trainingendsnow"
+        ],
+        "fg_castle_wars": [
+            "fg_castle_wars_ru"
+        ],
+        "forrestville": [
+            "forrestville_ru"
+        ],
+        "mp_foy_ba": [
+            "foy_ru"
+        ],
+        "free_port": [
+            "mp_sps_free_port_f_cod"
+        ],
+        "fucking_cold": [
+            "gfm_fucking_cold"
+        ],
+        "gaperon": [
+            "gaperon_hq"
+        ],
+        "cafe2": [
+            "cafe"
+        ],
+        "gfm_anothertown": [
+            "gfm_anothertownr"
+        ],
+        "sabesway_du_mot": [
+            "gfm_sabesway_du_mot_hq"
+        ],
+        "ghetto_sd": [
+            "swat_ghetto"
+        ],
+        "gp_callofduty2": [
+            "gp_callofduty"
+        ],
+        "grajsko_crno": [
+            "grajsko_crno_hq",
+            "grajsko_ru"
+        ],
+        "haunted_red": [
+            "haunted_red_hqru",
+            "haunted_red_hq"
+        ],
+        "hillassault": [
+            "hillassault1.1"
+        ],
+        "hob_foy_tdm": [
+            "hob_foy_sd"
+        ],
+        "industrial_sd": [
+            "swat_industrial"
+        ],
+        "inselburg": [
+            "inselburg_ru"
+        ],
+        "island_assault_raw": [
+            "island_assault_bas"
+        ],
+        "jordan": [
+            "jordan_market_ru"
+        ],
+        "mp_kharkov": [
+            "kharkov_sd"
         ]
     }
 }
