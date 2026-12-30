@@ -119,7 +119,8 @@
         ],
         "ramadi": [
             "rev_ramadi_uo",
-            "swat_ramadi"
+            "swat_ramadi",
+            "ramadi_uo"
         ],
         "ns_bunkercourt2": [
             "bunkercourt2_a_vs_g"
@@ -636,7 +637,8 @@
         ],
         "arkov": [
             "mp_arkov",
-            "arkov_art"
+            "arkov_art",
+            "arkov4"
         ],
         "mp_cobra": [
             "swat_mp_cobra",
@@ -697,7 +699,8 @@
             "hotchkiss_2026"
         ],
         "stalingrad_line_of_fire2": [
-            "stalingrad_line_of_fire_v1.1"
+            "stalingrad_line_of_fire_v1.1",
+            "stalingrad_line_of_fire"
         ],
         "mp_bocage": [
             "bas_bocage_beta"
@@ -1088,6 +1091,97 @@
         ],
         "108_sf_ru": [
             "108_sous_faye"
+        ],
+        "going_coastal": [
+            "going_coastal_ru"
+        ],
+        "mink_night": [
+            "hhk_mink_night_b2"
+        ],
+        "hafen_beta": [
+            "hafen_beta_ru"
+        ],
+        "gfm_la_breche_v1_2": [
+            "la_breche_ru"
+        ],
+        "mp_winter_garrison": [
+            "winter_garrison",
+            "winter_garrison_ru"
+        ],
+        "mp_avignon": [
+            "mp_avignon_am",
+            "mp_avignon_br",
+            "mp_avignon_ru"
+        ],
+        "navarone_v2": [
+            "navarone"
+        ],
+        "officespace": [
+            "officespace_r"
+        ],
+        "pergamonmuseum_v1_1": [
+            "pergamonmuseum"
+        ],
+        "hizabala_city": [
+            "rev_hizabalacity_uo"
+        ],
+        "river_3_sd": [
+            "river_2_sd"
+        ],
+        "sealion-para": [
+            "sealion-para-beta"
+        ],
+        "south_central": [
+            "swat_south_central"
+        ],
+        "tid_encirclement": [
+            "tid_encirclement_ru"
+        ],
+        "the_ilu_v2": [
+            "the_ilu"
+        ],
+        "uo_neuville": [
+            "uo_neuville_am",
+            "uo_neuville_br",
+            "uo_neuville_ru"
+        ],
+        "mp_oase": [
+            "uo_oase_2",
+            "ff56_oase"
+        ],
+        "mp_arnhem2": [
+            "arnhem-adiga"
+        ],
+        "af505_v3": [
+            "af505_ru"
+        ],
+        "air_field": [
+            "mp_sps_air_field_cod"
+        ],
+        "alpestra": [
+            "alpestra_ru"
+        ],
+        "armorgeddon_night": [
+            "armorgeddon_night_mtl"
+        ],
+        "arnhem_down": [
+            "arnhem_down_br",
+            "arnhem_down_ru"
+        ],
+        "aschaffenburg": [
+            "aschaffenburg_rip"
+        ],
+        "atb_uo_edition": [
+            "swat_atb",
+            "atb_uo_edition_fixed"
+        ],
+        "awp": [
+            "dh_awp",
+            "awp_jungle",
+            "awp_ru"
+        ],
+        "snowday": [
+            "snowday_ru"
         ]
     }
 }
