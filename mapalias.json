@@ -48,7 +48,8 @@
         "mp_dawnville": [
             "mp_uo_dawnville",
             "bu_uo_dawnville",
-            "lw_dawnville"
+            "lw_dawnville",
+            "dr_dawnville"
         ],
         "mp_depot": [
             "mp_uo_depot",
@@ -229,7 +230,8 @@
             "bu_uo_harbor"
         ],
         "castle2": [
-            "castle"
+            "castle",
+            "castle2_sd"
         ],
         "dieville_3": [
             "dieville"
@@ -371,7 +373,8 @@
             "gfm_chateau"
         ],
         "mp_ship": [
-            "ctf_ship"
+            "ctf_ship",
+            "ctf_ship_russian"
         ],
         "mp_stalingrad": [
             "ctf_stalingrad",
@@ -421,7 +424,8 @@
         ],
         "mp_beach_final": [
             "mp_beach_winter",
-            "mp_beach_final_beta"
+            "mp_beach_final_beta",
+            "beach_uo"
         ],
         "mp_hollenberg": [
             "mp_uo_hollenberg",
@@ -488,7 +492,8 @@
             "gfm_brecourt_russian"
         ],
         "carcasson_final": [
-            "carcasson_ctf_final"
+            "carcasson_ctf_final",
+            "carcasson"
         ],
         "carentan_winter": [
             "carentan_winter_am",
@@ -562,7 +567,9 @@
         ],
         "cs_office": [
             "swat_cs_office",
-            "dsr_office"
+            "dsr_office",
+            "cs_office_ru",
+            "cs_office_sd"
         ],
         "ratsdining": [
             "swat_ratsdining"
@@ -778,7 +785,10 @@
             "gfm_bessonies_v1.1"
         ],
         "casa_de_austin": [
-            "gfm_casa_de_austin"
+            "gfm_casa_de_austin",
+            "casa_de_austin2",
+            "casa_de_austin_r",
+            "casa_de_austin_sd"
         ],
         "mp_crossrd_beta": [
             "gfm_crossrd_beta"
@@ -1078,7 +1088,8 @@
             "cybatown_ru"
         ],
         "dob_rats": [
-            "dob_rats_fixed"
+            "dob_rats_fixed",
+            "dob_rats_ru"
         ],
         "druckkammernfinal": [
             "druckkammern"
@@ -1092,8 +1103,9 @@
         "108_sf_ru": [
             "108_sous_faye"
         ],
-        "going_coastal": [
-            "going_coastal_ru"
+        "coastal": [
+            "going_coastal_ru",
+            "going_coastal"
         ],
         "mink_night": [
             "hhk_mink_night_b2"
@@ -1182,6 +1194,79 @@
         ],
         "snowday": [
             "snowday_ru"
+        ],
+        "bakassu": [
+            "bakassu_sd"
+        ],
+        "barbecue": [
+            "barbecue_ru"
+        ],
+        "bins_compound": [
+            "bins_compound2"
+        ],
+        "mp_bircheshead": [
+            "bircheshead_ru"
+        ],
+        "normandy": [
+            "boom_normandy"
+        ],
+        "bootcamp": [
+            "bootcamp_ru"
+        ],
+        "bounce": [
+            "bounce_quiet"
+        ],
+        "uo-brecourtmanor": [
+            "brecourt_manor_fixed"
+        ],
+        "burgundy_xmas": [
+            "burgundy_xmas_am",
+            "burgundy_xmas_br",
+            "burgundy_xmas_ru"
+        ],
+        "camp_slayer": [
+            "camp_slayer_ru"
+        ],
+        "cani": [
+            "cani_ru"
+        ],
+        "castillo": [
+            "castillo_ru"
+        ],
+        "chopshop_sd": [
+            "chopshop_ru",
+            "swat_chopshop",
+            "chops_ru"
+        ],
+        "cobra_quiet": [
+            "cobra_quiet_ru"
+        ],
+        "commando": [
+            "commando_2"
+        ],
+        "corridor": [
+            "corridor_ru"
+        ],
+        "crash_uo_beta": [
+            "crash_uo_quiet"
+        ],
+        "aoe_crete": [
+            "creteuobeta"
+        ],
+        "mp_uo_benouville": [
+            "ctf_benouville_ru"
+        ],
+        "deadmansland2_mtl": [
+            "deadmansland2_sd_mtl"
+        ],
+        "de_cbble_remix": [
+            "de_cbble"
+        ],
+        "de_piranesi": [
+            "de_piranesi_ru"
+        ],
+        "dm_aztec": [
+            "dm_aztec_old"
         ]
     }
 }
