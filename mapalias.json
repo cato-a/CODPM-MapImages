@@ -9,7 +9,10 @@
             "wawa_3daim_russian",
             "mp_deathrun_3daim",
             "swat_wawa_3daim",
-            "mp_wawa_3daim_ru"
+            "mp_wawa_3daim_ru",
+            "wawa_redux_american",
+            "wawa_redux_russian",
+            "wawa_redux_british"
         ],
         "fm_squishydeath": [
             "fm_squishydeath_easy",
@@ -184,7 +187,9 @@
             "valley",
             "gfm_valley_day_v3",
             "onex_valley_day",
-            "rdx_valley_day"
+            "rdx_valley_day",
+            "mp_valleycrazy",
+            "valleyv1"
         ],
         "mp_valley_night_v3": [
             "swat_valley_night_v3"
@@ -438,7 +443,9 @@
             "mp_chateau_ru2",
             "dsr_chateau",
             "dsr_chateau_usa",
-            "gfm_chateau"
+            "gfm_chateau",
+            "nwg_chateau_hq",
+            "mp_chateau_sd"
         ],
         "mp_ship": [
             "ctf_ship",
@@ -536,7 +543,9 @@
             "lw_nuenen"
         ],
         "remagen": [
-            "remagen_v1.1"
+            "remagen_v1.1",
+            "remagen_ctf",
+            "remagen_sd"
         ],
         "rats": [
             "de_rats"
@@ -1081,7 +1090,10 @@
             "gfm_warsaw"
         ],
         "mp_westwall": [
-            "gfm_westwall_ru"
+            "gfm_westwall_ru",
+            "bsd_cg_westwall_brit",
+            "bsd_cg_westwall_ru",
+            "bsd_cg_westwall"
         ],
         "mp_wilsum": [
             "gfm_wilsum"
@@ -1345,7 +1357,9 @@
             "swat_south_central"
         ],
         "tid_encirclement": [
-            "tid_encirclement_ru"
+            "tid_encirclement_ru",
+            "tid_rip_ru",
+            "tid_rip"
         ],
         "the_ilu_v2": [
             "the_ilu"
@@ -1535,7 +1549,10 @@
             "mp_foy_west"
         ],
         "free_port": [
-            "mp_sps_free_port_f_cod"
+            "mp_sps_free_port_f_cod",
+            "free_port_final",
+            "mp_free_port_f",
+            "free_port_f"
         ],
         "fucking_cold": [
             "gfm_fucking_cold"
@@ -1903,7 +1920,8 @@
             "rev_swat_hotchkiss"
         ],
         "mp_medusacorp": [
-            "rev_swat_medusacorp"
+            "rev_swat_medusacorp",
+            "swat_medusacorp"
         ],
         "swat_methlab": [
             "rev_swat_methlab",
@@ -1915,7 +1933,8 @@
         ],
         "trainingarea_sd": [
             "rev_swat_trainingarea",
-            "mp_trainingarea_ru"
+            "mp_trainingarea_ru",
+            "swat_trainingarea"
         ],
         "rrms_sewer_rat": [
             "rrms_sewer_rat_tdm"
@@ -2119,10 +2138,6 @@
             "bm_neuville_uo",
             "mp_neuville_lib"
         ],
-        "bsd_cg_westwall": [
-            "bsd_cg_westwall_brit",
-            "bsd_cg_westwall_ru"
-        ],
         "csb3": [
             "candyshop_beta"
         ],
@@ -2204,10 +2219,6 @@
         ],
         "ols_foy": [
             "foysniper"
-        ],
-        "free_port_f": [
-            "free_port_final",
-            "mp_free_port_f"
         ],
         "frozens_pyramidv1": [
             "frozens_pyramidv2"
@@ -2624,10 +2635,9 @@
             "mp_uo_brjansk2"
         ],
         "mp_broadsword": [
-            "mp_uo_broadsword_lg_beta"
-        ],
-        "mp_broadsword_sm": [
-            "mp_uo_broadsword_sm_beta"
+            "mp_uo_broadsword_lg_beta",
+            "mp_uo_broadsword_sm_beta",
+            "mp_broadsword_sm"
         ],
         "mp_uo_carnagie": [
             "mp_uo_carnagie_lib"
@@ -2681,9 +2691,6 @@
         ],
         "gfm_valleyassault_b2": [
             "mp_valleyassault_b2"
-        ],
-        "valleyv1": [
-            "mp_valleycrazy"
         ],
         "ff56_valogne_final": [
             "mp_valogne_final"
@@ -2751,9 +2758,6 @@
             "northwood_br",
             "northwood_ru"
         ],
-        "mp_chateau_sd": [
-            "nwg_chateau_hq"
-        ],
         "mp_oasis": [
             "oasis_sd"
         ],
@@ -2792,7 +2796,8 @@
             "osl_devils_cliff"
         ],
         "water_falls": [
-            "osl_water_falls"
+            "osl_water_falls",
+            "mp_sps_water_falls_cod"
         ],
         "outlawsdv-snow": [
             "outlawsdv-snownight"
@@ -2802,7 +2807,8 @@
         ],
         "mp_pestilence": [
             "pestilence_sd",
-            "pestilence_sd_ru"
+            "pestilence_sd_ru",
+            "pestilence"
         ],
         "gb_sd2": [
             "piss-haus-park",
@@ -2831,9 +2837,6 @@
             "reinsville1.1",
             "reinsville2_ru",
             "reinsville_hq"
-        ],
-        "remagen_sd": [
-            "remagen_ctf"
         ],
         "research_facility": [
             "research_facility_ru"
@@ -2864,10 +2867,9 @@
             "scrap_scuffle_sd"
         ],
         "section_z": [
-            "section_z2"
-        ],
-        "section_z_ext": [
-            "section_z_ext2"
+            "section_z2",
+            "section_z_ext2",
+            "section_z_ext"
         ],
         "sgt_peppers_retreat_b1": [
             "sgt_peppers_ru"
@@ -2916,9 +2918,6 @@
         "therock_night": [
             "the_rock_night_mtl"
         ],
-        "tid_rip": [
-            "tid_rip_ru"
-        ],
         "mp_tigerhunt": [
             "tigerhunt_nomg"
         ],
@@ -2958,10 +2957,6 @@
         ],
         "uodocks_beta": [
             "wakka-uodocks"
-        ],
-        "wawa_redux_british": [
-            "wawa_redux_american",
-            "wawa_redux_russian"
         ],
         "winterside_r": [
             "winterside_ru"
