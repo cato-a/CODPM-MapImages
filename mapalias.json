@@ -347,7 +347,8 @@
             "mp_harbor_v12",
             "ctf_harbor",
             "dsr_harbor",
-            "mp_harbor_freeride"
+            "mp_harbor_freeride",
+            "bob_harbor"
         ],
         "mp_aim": [
             "sk_aim",
@@ -656,7 +657,8 @@
         ],
         "mp_canal": [
             "ff56_canal",
-            "gfm_canal"
+            "gfm_canal",
+            "canal"
         ],
         "hq_standoff": [
             "hq_standoff_1"
@@ -783,7 +785,8 @@
             "gfm_le_gorges"
         ],
         "algiers_final_v2": [
-            "gfm_algiers"
+            "gfm_algiers",
+            "algiers"
         ],
         "arcville": [
             "gfm_arcville"
@@ -842,8 +845,9 @@
         "gradlinsta": [
             "gfm_gradlinsta"
         ],
-        "gunassault_v1.1": [
-            "gfm_gunassault_v1.1"
+        "gunassault": [
+            "gfm_gunassault_v1.1",
+            "gunassault_v1.1"
         ],
         "mp_hillman": [
             "gfm_hillman"
@@ -1108,11 +1112,14 @@
         "bayville": [
             "bayville_russian"
         ],
-        "claireville_dam_f": [
-            "mp_sps_claireville_dam_cod"
+        "claireville_dam": [
+            "mp_sps_claireville_dam_cod",
+            "claireville_dam_f",
+            "hhk_claireville_dam"
         ],
         "corpsiege_uo": [
-            "corpsiege_swat"
+            "corpsiege_swat",
+            "chk_corpsiege_final"
         ],
         "cybatownv08": [
             "cybatown_ru"
@@ -1189,7 +1196,8 @@
         ],
         "mp_oase": [
             "uo_oase_2",
-            "ff56_oase"
+            "ff56_oase",
+            "austin_oase"
         ],
         "mp_arnhem2": [
             "arnhem-adiga"
@@ -1235,7 +1243,8 @@
             "bins_compound2"
         ],
         "mp_bircheshead": [
-            "bircheshead_ru"
+            "bircheshead_ru",
+            "bircheshead_2"
         ],
         "normandy": [
             "boom_normandy"
@@ -1461,6 +1470,74 @@
         ],
         "mp_beach_night_final": [
             "mp_beach_night"
+        ],
+        "kursk_lite2": [
+            "kursk_lite_am"
+        ],
+        "3l_nowayacross_cod_night": [
+            "3l_nowayacross_cod1_night",
+            "hhk_3l_nowayacross_cod_night"
+        ],
+        "10_tanks": [
+            "bof_tanks"
+        ],
+        "108_fournols": [
+            "108_fournols_nomg",
+            "108_fournols_ru"
+        ],
+        "asg_last_man-standing": [
+            "asg_last_man_standing"
+        ],
+        "a_bridge_too_far": [
+            "a_bridge_to_far"
+        ],
+        "beaumont_dusk_final": [
+            "beaumont_dusk"
+        ],
+        "beaumont_night_final": [
+            "beaumont_night"
+        ],
+        "berlov": [
+            "berlov2",
+            "berlov3",
+            "berlov_small"
+        ],
+        "big_boom_four": [
+            "big_boom_four_v1"
+        ],
+        "dayatthelake1": [
+            "dayatthelake1.1"
+        ],
+        "3l_nowayacross_cod1": [
+            "hhk_3l_nowayacross_cod1"
+        ],
+        "mp_vok_final_day": [
+            "hhk_vok_sniper"
+        ],
+        "mp_deadly_arena": [
+            "hhk_mp_deadly_arena"
+        ],
+        "snipers_town": [
+            "hhk_snipers_town",
+            "hhk_snipers_town_final"
+        ],
+        "hamlet": [
+            "hamlet_ru"
+        ],
+        "ff56_kalt": [
+            "hob_kalt"
+        ],
+        "icsl_islands_v1": [
+            "icsl_islands_v2"
+        ],
+        "asus_saw_mill": [
+            "icsl_saw_mill"
+        ],
+        "d_harbor": [
+            "d_harbor_ru"
+        ],
+        "ifb_uo_harbor": [
+            "lw_harbor"
         ]
     }
 }
