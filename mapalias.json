@@ -524,7 +524,9 @@
             "ff56_nuenen",
             "mp_nuenen",
             "gfm_nuenen_hq",
-            "lw_nuenen_ctf"
+            "lw_nuenen_ctf",
+            "nuenen_2",
+            "nuenen_ru"
         ],
         "gfm_plaisance_du_gers_sommer_beta_2.2": [
             "gfm_plaisance_du_gers_sommer_beta_2.0"
@@ -586,7 +588,9 @@
         ],
         "mp_infiltration": [
             "swat_infiltration",
-            "infiltration"
+            "infiltration",
+            "rev_infiltration_uo",
+            "ac_infiltration_uo"
         ],
         "cs_office": [
             "swat_cs_office",
@@ -1145,13 +1149,16 @@
             "going_coastal"
         ],
         "mink_night": [
-            "hhk_mink_night_b2"
+            "hhk_mink_night_b2",
+            "mink_night_b2"
         ],
         "hafen_beta": [
             "hafen_beta_ru"
         ],
-        "gfm_la_breche_v1_2": [
-            "la_breche_ru"
+        "la_breche_v1.2": [
+            "la_breche_ru",
+            "la_breche_v1.1",
+            "gfm_la_breche_v1_2"
         ],
         "mp_winter_garrison": [
             "winter_garrison",
@@ -1538,6 +1545,69 @@
         ],
         "ifb_uo_harbor": [
             "lw_harbor"
+        ],
+        "industrial_zone": [
+            "industrial_zone_ru",
+            "indus_z"
+        ],
+        "island_assault_v2": [
+            "island_assault_v1"
+        ],
+        "iss_bunker": [
+            "iss_bunker_b"
+        ],
+        "iss_hillville_ii": [
+            "iss_hillville"
+        ],
+        "azzem": [
+            "ma_azzem_beta"
+        ],
+        "mogadishu": [
+            "mogadishu_ru"
+        ],
+        "iss_sniperarena_v2": [
+            "iss_onlyarena"
+        ],
+        "hhk_islands_final": [
+            "hhk_islands_ii",
+            "hhk_mp_islands"
+        ],
+        "omc_snipertowersdm": [
+            "omc_snipertowerstdm",
+            "omc_snipertowersmulti"
+        ],
+        "portvillage": [
+            "portvillage_ru"
+        ],
+        "saintpeterburgseaport": [
+            "rev_saintpeterburgseaport"
+        ],
+        "rrms_hollow_stone": [
+            "rrms_hollow_stone_b"
+        ],
+        "riviera-sands-final": [
+            "riviera-sands"
+        ],
+        "ronstreet": [
+            "ronstreet_ru"
+        ],
+        "scqc_farmer": [
+            "scqc_farmer_ru"
+        ],
+        "beach-vs-ship": [
+            "sk2_beach-vs-ship"
+        ],
+        "sos_airfield_beta2": [
+            "sos_airfield_c"
+        ],
+        "sos_dawnvilleii_b": [
+            "sos_dawnville_beta"
+        ],
+        "sos_flagship_b": [
+            "sos_flagship_c"
+        ],
+        "sos_secretbase_b": [
+            "sos_secretbaseii_d"
         ]
     }
 }
