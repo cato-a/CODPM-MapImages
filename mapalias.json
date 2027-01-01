@@ -8,7 +8,8 @@
             "wawa_3daim_british",
             "wawa_3daim_russian",
             "mp_deathrun_3daim",
-            "swat_wawa_3daim"
+            "swat_wawa_3daim",
+            "mp_wawa_3daim_ru"
         ],
         "fm_squishydeath": [
             "fm_squishydeath_easy",
@@ -46,26 +47,39 @@
             "ctf_carentan",
             "dr_karen_br",
             "dr_karen_ru",
-            "dr_karen"
+            "dr_karen",
+            "mp_carentan2_night",
+            "mp_carentan_lib",
+            "mp_uo_carentan_beta"
         ],
         "mp_dawnville": [
             "mp_uo_dawnville",
             "bu_uo_dawnville",
             "lw_dawnville",
-            "dr_dawnville"
+            "dr_dawnville",
+            "mp_dawnville_lib",
+            "mp_uo_dawnville_beta",
+            "nwg_dawnville"
         ],
         "mp_depot": [
             "mp_uo_depot",
-            "bu_uo_depot"
+            "bu_uo_depot",
+            "gfm_depot_amis",
+            "mp_depot_ru",
+            "nwg_depot"
         ],
         "mp_hurtgen": [
             "mp_uo_hurtgen",
             "mp_hurtgen_base",
-            "mp_hurtgen_ba"
+            "mp_hurtgen_ba",
+            "hurtgen_zheck",
+            "mp_pcgo_hurtgen_base",
+            "mp_uo_hurtgen_beta"
         ],
         "mp_powcamp": [
             "mp_uo_powcamp",
-            "bu_uo_powcamp"
+            "bu_uo_powcamp",
+            "mp_powcamp_lib"
         ],
         "sadrcity": [
             "mp_sadrcity",
@@ -88,7 +102,9 @@
         ],
         "mp_neuville": [
             "uo_neuville_ctf",
-            "mp_neuville_bas_z"
+            "mp_neuville_bas_z",
+            "neuville",
+            "mp_neuville_ru"
         ],
         "mp_tigertown": [
             "uo_tigertown_ctf",
@@ -126,7 +142,8 @@
         "ramadi": [
             "rev_ramadi_uo",
             "swat_ramadi",
-            "ramadi_uo"
+            "ramadi_uo",
+            "mp_ramadi"
         ],
         "ns_bunkercourt2": [
             "bunkercourt2_a_vs_g"
@@ -136,7 +153,9 @@
         ],
         "mp_uo_stanjel": [
             "mp_stanjel",
-            "gfm_stanjel"
+            "gfm_stanjel",
+            "stanjel",
+            "mp_stanjel_usa"
         ],
         "mp_amberville_2": [
             "swat_amberville_2",
@@ -146,29 +165,39 @@
         ],
         "mp_bunkermay": [
             "swat_bunkermay_d",
-            "mp_bunkermay_d"
+            "mp_bunkermay_d",
+            "zzz_bmclassic2007",
+            "zzz_bunkermay2007_d"
         ],
         "mp_bunkermay_n": [
-            "swat_bunkermay_n"
+            "swat_bunkermay_n",
+            "zzz_bunkermay2007_n"
         ],
         "mp_cargo": [
-            "swat_cargo"
+            "swat_cargo",
+            "mp_cargo_ru"
         ],
         "mp_valley_day_v3": [
             "swat_valley_day_v3",
             "mp_valley_bas",
-            "esa_valley_day"
+            "esa_valley_day",
+            "valley",
+            "gfm_valley_day_v3",
+            "onex_valley_day",
+            "rdx_valley_day"
         ],
         "mp_valley_night_v3": [
             "swat_valley_night_v3"
         ],
         "nm_lazertag": [
-            "nm_lazertag_maxawe"
+            "nm_lazertag_maxawe",
+            "nm_lazertag_ru"
         ],
         "sandboxx_mtl": [
             "sandbox_mm",
             "sandbox_mtl",
-            "sandbox2_mtl"
+            "sandbox2_mtl",
+            "sandbox_nm"
         ],
         "the_farm": [
             "the_farm_final",
@@ -189,21 +218,26 @@
             "mohsh_berlin_bri",
             "mohsh_berlin_rus",
             "gfm_mohsh_berlin_ru",
-            "mohsh_berlin_beta_v2"
+            "mohsh_berlin_beta_v2",
+            "mp_berlin_revisited"
         ],
         "mp_thunderville": [
             "swat_thunderville",
             "gfm_thunderville",
-            "gfm_thunderville_v2"
+            "gfm_thunderville_v2",
+            "mp_thunderville_v2",
+            "mp_thunderville_v2_r"
         ],
         "daybreak2.0": [
             "swat_daybreak2.0",
-            "gfm_daybreak_hq"
+            "gfm_daybreak_hq",
+            "daybreak"
         ],
         "mp_offensive": [
             "uo_offensive",
             "gfm_offensive",
-            "mp_offensive_ld"
+            "mp_offensive_ld",
+            "mp_beta_offensive"
         ],
         "the_bridge": [
             "moh_bridge_sdver",
@@ -264,39 +298,48 @@
         ],
         "mp_brawl": [
             "mp_brawl2",
-            "ff56_brawl"
+            "ff56_brawl",
+            "brawl_ctf"
         ],
         "dawnville_winter": [
             "mp_dawnville-winter",
             "mp_bbc_dawnville"
         ],
         "mp_dniprov": [
-            "dniprov"
+            "dniprov",
+            "mp_dniprov_beta"
         ],
         "hedgrow2": [
             "hedgrow_1.2",
             "gfm_hedgrow_1.2",
-            "hedgrow"
+            "hedgrow",
+            "mp_hedgerow"
         ],
         "mp_rural_rumble_d": [
-            "swat_rural_rumble_d"
+            "swat_rural_rumble_d",
+            "mp_rural_rumble_public_beta",
+            "mp_uo_rural_rumble_d"
         ],
         "mp_rural_rumble_n": [
-            "swat_rural_rumble_n"
+            "swat_rural_rumble_n",
+            "mp_uo_rural_rumble_n"
         ],
         "mp_stcomedumont": [
             "swat_stcomedumont",
             "gfm_stcomedumont",
-            "stcomedumont_beta"
+            "stcomedumont_beta",
+            "stcomedumont_ru"
         ],
         "mp_stemere-sd": [
             "mp_stemere-tdm"
         ],
         "mp_streetwar": [
-            "mp_streetwar_b1"
+            "mp_streetwar_b1",
+            "streetwar_ru"
         ],
         "mp_shackleford": [
-            "mp_shacklefordlf"
+            "mp_shacklefordlf",
+            "shackleford"
         ],
         "mp_swampv2": [
             "dcoy_swamp"
@@ -327,7 +370,9 @@
         ],
         "townville": [
             "townville_beta",
-            "gfm_townville"
+            "gfm_townville",
+            "townville_uo",
+            "townville_ru"
         ],
         "toybox_bloodbath": [
             "swat_toybox_bloodbath"
@@ -360,16 +405,22 @@
         ],
         "bismarck_mtl": [
             "bismarck_ge_mtl",
-            "dh_bismarck_ge_mtl"
+            "dh_bismarck_ge_mtl",
+            "bismarck_ge_nm_mtl"
         ],
         "lw_bellicourt": [
             "ctf_bellicourt",
-            "bellicourt"
+            "bellicourt",
+            "mp_bellicourt_day"
         ],
         "mp_brecourt": [
             "ctf_brecourt",
             "lw_brecourt",
-            "mp_brecourt_uo"
+            "mp_brecourt_uo",
+            "um_java",
+            "mp_brecourt_pacific",
+            "mp_um_brecourt_p",
+            "mp_um_java"
         ],
         "ctf_bunkers_v3_day_us": [
             "ctf_bunkers_v3_day_br",
@@ -403,28 +454,37 @@
             "dh_railyard_ctf",
             "railyard_ctf",
             "lw_railyard",
-            "mp_railyard_freeride"
+            "mp_railyard_freeride",
+            "mp_uo_railyard_ctf"
         ],
         "tenchu": [
-            "dh_tenchu"
+            "dh_tenchu",
+            "tenchu_ru"
         ],
         "cs_train": [
-            "dh_train"
+            "dh_train",
+            "mp_trainyard"
         ],
         "dh_football": [
             "football"
         ],
         "mp_burgundy": [
             "gfm_burgundy",
-            "mp_burgundy_ld"
+            "mp_burgundy_ld",
+            "burgundy",
+            "burgundy_ru"
         ],
         "german_town": [
             "gfm_german_town_hq",
             "gfm_german_town",
-            "gfm_german_town_2"
+            "gfm_german_town_2",
+            "german_town_ru",
+            "mp_german_town",
+            "mp_germantown"
         ],
         "isengard_helms2_mtl": [
-            "isengard_helms_mtl"
+            "isengard_helms_mtl",
+            "isengard_helms_mtl_without_music"
         ],
         "leap-of-faith": [
             "leap-of-faith_hard"
@@ -458,16 +518,19 @@
         ],
         "mp_rocket": [
             "uo_rocket_ctf",
-            "bas_rocket_beta"
+            "bas_rocket_beta",
+            "mp_rocket_ru"
         ],
         "vikings_omaha": [
-            "uo_viks_omaha_v3"
+            "uo_viks_omaha_v3",
+            "viks_omaha_ru"
         ],
         "dh_soccer": [
             "soccer"
         ],
         "ctf_bazolles": [
-            "lw_bazolles"
+            "lw_bazolles",
+            "bazolles"
         ],
         "ctf_nuenen": [
             "lw_nuenen"
@@ -479,13 +542,16 @@
             "de_rats"
         ],
         "ville": [
-            "le_ville"
+            "le_ville",
+            "ville_ru"
         ],
         "mp_priory": [
-            "mp_priory2"
+            "mp_priory2",
+            "mp_priory_ru"
         ],
         "mp_vacant": [
-            "mp_vacant_am"
+            "mp_vacant_am",
+            "mp_vacant2"
         ],
         "monopoly": [
             "bs_monopoly",
@@ -500,7 +566,8 @@
             "viaduct_r2"
         ],
         "backyard_rebellion": [
-            "swat_backyard_rebellion"
+            "swat_backyard_rebellion",
+            "backyard_rebellion_ru"
         ],
         "mp_uo_killhouse": [
             "swat_killhouse2",
@@ -514,12 +581,14 @@
         ],
         "carcasson_final": [
             "carcasson_ctf_final",
-            "carcasson"
+            "carcasson",
+            "carcasson_ru"
         ],
         "carentan_winter": [
             "carentan_winter_am",
             "carentan_winter_br",
-            "carentan_winter_ru"
+            "carentan_winter_ru",
+            "mp_carentan_ru"
         ],
         "nuenen": [
             "ff56_nuenen_day",
@@ -540,7 +609,8 @@
             "gfm_road_of_death_beta_2.0"
         ],
         "mp_amfreville": [
-            "gfm_amfreville"
+            "gfm_amfreville",
+            "mp_amfreville_ru"
         ],
         "mp_bellicourt": [
             "gfm_bellicourt_v1_1",
@@ -549,38 +619,52 @@
         ],
         "mp_merderet": [
             "gfm_merderet",
-            "ff56_merderet"
+            "ff56_merderet",
+            "merderet_ru",
+            "mp_merderet_ctf",
+            "tbm_merderet_nf"
         ],
         "juno_beach_2": [
             "juno_beach_2_beta"
         ],
         "minister_final": [
             "lw_minister",
-            "minister"
+            "minister",
+            "mp_the_minister"
         ],
         "mp_italy": [
             "mp_bbc_italy",
-            "dr_italy"
+            "dr_italy",
+            "madmax_italy_r",
+            "italy",
+            "ctf_italy",
+            "madmax_italy",
+            "mp_italy_ru",
+            "mp_um_italy"
         ],
         "mp_deathrun_portalv2": [
             "mp_deathrun_portal"
         ],
         "mp_maaloy_final": [
             "mp_maaloy_2",
-            "gfm_maaloy"
+            "gfm_maaloy",
+            "mp_maaloy"
         ],
         "mp_uo_dufresne_winter": [
             "dufresne_winter_final",
             "gfm_dufresne_winter_final"
         ],
         "mp_uo_frontline3": [
-            "mp_uo_frontline"
+            "mp_uo_frontline",
+            "frontline"
         ],
         "mp_uo_vitebsk_final": [
-            "mp_uo_vitebsk_beta1"
+            "mp_uo_vitebsk_beta1",
+            "vitebsk"
         ],
         "cage_match": [
-            "swat_cage_match"
+            "swat_cage_match",
+            "mp_cagematch"
         ],
         "dob_nuketown": [
             "swat_dob_nuketown"
@@ -598,19 +682,25 @@
             "swat_cs_office",
             "dsr_office",
             "cs_office_ru",
-            "cs_office_sd"
+            "cs_office_sd",
+            "office",
+            "swat_office"
         ],
         "ratsdining": [
             "swat_ratsdining"
         ],
         "ratskitchen": [
-            "swat_ratskitchen"
+            "swat_ratskitchen",
+            "ratskitchen1",
+            "ratskitchen2",
+            "ratskitchennomusic"
         ],
         "zh_king": [
             "swat_zh_king"
         ],
         "bentys-place": [
-            "bentysplace"
+            "bentysplace",
+            "bentys_ru"
         ],
         "mp_eisberg": [
             "eisberg",
@@ -621,11 +711,13 @@
             "glassattack"
         ],
         "mp_dw_clans_dust_3_deluxe": [
-            "swat_dust3_deluxe_mp"
+            "swat_dust3_deluxe_mp",
+            "dust3"
         ],
         "storm_force_2_uo": [
             "gfm_storm_force_2_hq",
-            "gfm_storm_force_2.1"
+            "gfm_storm_force_2.1",
+            "storm_force_ru"
         ],
         "mp_austria": [
             "mp_austria_final",
@@ -635,7 +727,8 @@
             "mp_kursk_wint3r"
         ],
         "ba_narichino16": [
-            "mp_narichino17_sm"
+            "mp_narichino17_sm",
+            "mp_narichino_z"
         ],
         "badbreizh": [
             "cls_badbreizh",
@@ -648,14 +741,17 @@
             "nwg_foytan_2"
         ],
         "uo_flak88": [
-            "uo_flak88_mario"
+            "uo_flak88_mario",
+            "mp_super_mario"
         ],
         "avalanche_beta": [
             "ff56_avalanche"
         ],
         "bonneville": [
             "ff56_bonneville",
-            "gfm_bonneville"
+            "gfm_bonneville",
+            "bonneville_ru",
+            "mp_bonneville"
         ],
         "hob_bordertown": [
             "ff56_bordertown2",
@@ -677,14 +773,21 @@
         "arkov": [
             "mp_arkov",
             "arkov_art",
-            "arkov4"
+            "arkov4",
+            "mp_arkov2"
         ],
         "mp_cobra": [
             "swat_mp_cobra",
-            "mp_cobra2"
+            "mp_cobra2",
+            "cobra_quiet_ru",
+            "cobra_quiet",
+            "gfm_uo_cobra",
+            "mp_ecf_cobra",
+            "mp_uo_cobra"
         ],
         "mp_edgeofnowhere": [
-            "swat_edgeofnowhere"
+            "swat_edgeofnowhere",
+            "zzz_edgeofnowhere2007"
         ],
         "kalsingrad": [
             "mp_kalsingrad_final",
@@ -694,13 +797,18 @@
             "kursk_lite"
         ],
         "mp_bellicourt_night_fix": [
-            "gfm_bellicourt_night_fix"
+            "gfm_bellicourt_night_fix",
+            "mp_bellicourt_night"
         ],
         "mp_bouillon": [
             "mp_bouillon_f"
         ],
         "poker_table": [
-            "pokertable"
+            "pokertable",
+            "mp_uo_poker_table",
+            "poker_hq",
+            "poker_table_halloween",
+            "poker_table_ru"
         ],
         "mp_subharbor_day": [
             "subharbor",
@@ -708,16 +816,23 @@
         ],
         "mp_sainteny_v1": [
             "mp_sainteny_b2",
-            "gfm_sainteny_v1"
+            "gfm_sainteny_v1",
+            "mp_sainteny",
+            "mp_sainteny_ru"
         ],
         "mp_ouistreham": [
-            "mp_uo_ouistreham_2"
+            "mp_uo_ouistreham_2",
+            "mp_ouistreham2",
+            "mp_ouistreham_beta",
+            "mp_uo_ouistreham"
         ],
         "mp_samsite": [
-            "mp_uo_samsite"
+            "mp_uo_samsite",
+            "mp_uo_samsite_ru"
         ],
         "mp_varaville": [
-            "mp_uo_varaville"
+            "mp_uo_varaville",
+            "ff56_varaville"
         ],
         "portfolio": [
             "portfolio_fixed"
@@ -726,7 +841,8 @@
             "russian_dojo"
         ],
         "saint_maur_final": [
-            "saint_maur_final_uo"
+            "saint_maur_final_uo",
+            "saint_maur_ru"
         ],
         "brest": [
             "brestassault",
@@ -751,7 +867,8 @@
         "mp_pegasusday": [
             "ctf_pegasusday_beta",
             "ff56_pegasusday",
-            "mp_pegasusday_u1"
+            "mp_pegasusday_u1",
+            "mp_um_pegasusday"
         ],
         "destroyed_city_bas": [
             "destroyed_city_hq"
@@ -760,7 +877,9 @@
             "swat_de_dust02"
         ],
         "mp_container": [
-            "ff56_container"
+            "ff56_container",
+            "container",
+            "mp_cal_container"
         ],
         "desert_ruins": [
             "ff56_desert_ruins"
@@ -772,7 +891,8 @@
             "ff56_pegasusnight"
         ],
         "ff56_pegasus_bridge": [
-            "ff56_pegasus_bridge_uo"
+            "ff56_pegasus_bridge_uo",
+            "ctf_benouville_am"
         ],
         "mp_uo_redoktober": [
             "ff56_redoktober"
@@ -781,7 +901,9 @@
             "ff56_rocket_n"
         ],
         "mp_uo_slovak_beta1": [
-            "ff56_slovak"
+            "ff56_slovak",
+            "mp_uo_slovak",
+            "slovak_quiet"
         ],
         "winterambush": [
             "ff56_winterambush",
@@ -792,7 +914,9 @@
         ],
         "algiers_final_v2": [
             "gfm_algiers",
-            "algiers"
+            "algiers",
+            "mp_uo_algiers",
+            "swat_algiers"
         ],
         "arcville": [
             "gfm_arcville"
@@ -804,10 +928,12 @@
             "gfm_bahnhof"
         ],
         "mp_battle_for_dukla_pass": [
-            "gfm_battle_for_dukla_pass"
+            "gfm_battle_for_dukla_pass",
+            "mp_skyrail"
         ],
         "beaumont_day2": [
-            "gfm_beaumont_day2_hq"
+            "gfm_beaumont_day2_hq",
+            "beaumont_day"
         ],
         "beauville": [
             "gfm_beauville"
@@ -817,7 +943,8 @@
         ],
         "mp_bessonies": [
             "gfm_bessonies_v1.1",
-            "gfm_bessonies"
+            "gfm_bessonies",
+            "mp_bessonies_v1.1"
         ],
         "casa_de_austin": [
             "gfm_casa_de_austin",
@@ -856,17 +983,20 @@
             "gunassault_v1.1"
         ],
         "mp_hillman": [
-            "gfm_hillman"
+            "gfm_hillman",
+            "mp_hillman_beta"
         ],
         "mp_hillman_day": [
-            "gfm_hillman_day"
+            "gfm_hillman_day",
+            "mp_hillman_day_beta"
         ],
         "mp_hospital": [
             "gfm_hospital"
         ],
         "mp_junobeach_final": [
             "gfm_junobeach_final",
-            "ff56_junobeach"
+            "ff56_junobeach",
+            "mp_junobeach"
         ],
         "kill_quiet": [
             "gfm_kill_quiet"
@@ -878,21 +1008,25 @@
             "gfm_mini_foy"
         ],
         "mp_murmansk": [
-            "gfm_murmansk"
+            "gfm_murmansk",
+            "murmansk"
         ],
         "mp_narva": [
-            "gfm_narva_hq"
+            "gfm_narva_hq",
+            "mp_narva_ru"
         ],
         "mp_neuville-winter": [
             "gfm_neuville-winter",
             "gfm_snowville",
-            "mp_neuville_snovvy"
+            "mp_neuville_snovvy",
+            "mp_snowville"
         ],
         "mp_ni_v1.0": [
             "gfm_ni_v1.0"
         ],
         "occupy": [
-            "gfm_occupy"
+            "gfm_occupy",
+            "occupy_ru"
         ],
         "mp_ortona_streets_d": [
             "gfm_ortona_streets_hq"
@@ -904,33 +1038,41 @@
             "gfm_rsc"
         ],
         "sconseville_beta4": [
-            "gfm_sconseville_beta"
+            "gfm_sconseville_beta",
+            "sconseville_beta"
         ],
         "moh_southernfrance": [
-            "gfm_southernfrance"
+            "gfm_southernfrance",
+            "gfm_france"
         ],
         "mp_silo2": [
-            "gfm_stlo2"
+            "gfm_stlo2",
+            "mp_rocketsilo"
         ],
         "mp_st-gatien_beta": [
             "gfm_st-gatien_beta"
         ],
         "mp_uo_telemark": [
-            "gfm_telemark"
+            "gfm_telemark",
+            "mp_telemark"
         ],
         "gfm_the_last_days": [
-            "gfm_the_last_days_v1"
+            "gfm_the_last_days_v1",
+            "mp_the_last_days"
         ],
         "german_hideout": [
             "gfm_german_hideout",
             "german_hideout_ru"
         ],
         "vasica": [
-            "gfm_vasica"
+            "gfm_vasica",
+            "mp_vasica"
         ],
         "viaduct": [
             "gfm_viaduct",
-            "viaduct_m"
+            "viaduct_m",
+            "mp_viaduct_d",
+            "xs_viaduct_r2"
         ],
         "mp_vierville_night": [
             "gfm_vierville"
@@ -958,7 +1100,8 @@
             "hq_crash_2",
             "hq_crash_3",
             "hq_crash_4",
-            "hq_crash1"
+            "hq_crash1",
+            "zom_crash"
         ],
         "hq_crucible": [
             "hq_crucible_1",
@@ -1040,10 +1183,13 @@
             "lw_kellys_heroes"
         ],
         "mp_prison": [
-            "lw_prison_yard_2"
+            "lw_prison_yard_2",
+            "prison",
+            "prison_ru"
         ],
         "swat_mp_scrapyard": [
-            "lw_scrapyard"
+            "lw_scrapyard",
+            "mp_scrapyard"
         ],
         "mp_dob_firefight": [
             "mp_az_firefight"
@@ -1088,10 +1234,15 @@
             "mp_noville_2"
         ],
         "mp_novoutpost": [
-            "mp_novoutpost2"
+            "mp_novoutpost2",
+            "mp_novoutpost3",
+            "surikats_base",
+            "tcl_base"
         ],
         "mp_plateau_b3": [
-            "mp_plateau_nt"
+            "mp_plateau_nt",
+            "mp_plateau",
+            "mp_plateau_b2"
         ],
         "mp_skirmish": [
             "mp_skirmish_beta"
@@ -1214,20 +1365,26 @@
             "arnhem-adiga"
         ],
         "af505_v3": [
-            "af505_ru"
+            "af505_ru",
+            "af505_v2",
+            "af505_v1"
         ],
         "air_field": [
             "mp_sps_air_field_cod"
         ],
         "alpestra": [
-            "alpestra_ru"
+            "alpestra_ru",
+            "gfm_alpestra"
         ],
         "armorgeddon_night": [
             "armorgeddon_night_mtl"
         ],
         "arnhem_down": [
             "arnhem_down_br",
-            "arnhem_down_ru"
+            "arnhem_down_ru",
+            "arnhem_winter_am",
+            "arnhem_winter_br",
+            "arnhem_winter_ru"
         ],
         "aschaffenburg": [
             "aschaffenburg_rip"
@@ -1256,7 +1413,9 @@
         ],
         "mp_bircheshead": [
             "bircheshead_ru",
-            "bircheshead_2"
+            "bircheshead_2",
+            "bircheshead",
+            "mp_bircheshead_v2"
         ],
         "normandy": [
             "boom_normandy"
@@ -1287,10 +1446,8 @@
         "chopshop_sd": [
             "chopshop_ru",
             "swat_chopshop",
-            "chops_ru"
-        ],
-        "cobra_quiet": [
-            "cobra_quiet_ru"
+            "chops_ru",
+            "rev_swat_chopshop"
         ],
         "commando": [
             "commando_2"
@@ -1302,14 +1459,16 @@
             "crash_uo_quiet"
         ],
         "aoe_crete": [
-            "creteuobeta"
+            "creteuobeta",
+            "xs2g_crete"
         ],
         "mp_uo_benouville": [
             "ctf_benouville_ru",
             "mp_benouville"
         ],
         "deadmansland2_mtl": [
-            "deadmansland2_sd_mtl"
+            "deadmansland2_sd_mtl",
+            "deadmansland_mtl"
         ],
         "de_cbble_remix": [
             "de_cbble"
@@ -1321,7 +1480,9 @@
             "dm_aztec_old"
         ],
         "mp_streets": [
-            "dr_streets"
+            "dr_streets",
+            "ctf_streets",
+            "mp_streets_beta"
         ],
         "village": [
             "dr_village"
@@ -1358,7 +1519,8 @@
             "ephyra.bsp"
         ],
         "mp_trainingendsnow": [
-            "esa_trainingendsnow"
+            "esa_trainingendsnow",
+            "rev_trainingendsnow"
         ],
         "fg_castle_wars": [
             "fg_castle_wars_ru"
@@ -1367,7 +1529,10 @@
             "forrestville_ru"
         ],
         "mp_foy_ba": [
-            "foy_ru"
+            "foy_ru",
+            "foybunker_sd",
+            "mp_cal_foy",
+            "mp_foy_west"
         ],
         "free_port": [
             "mp_sps_free_port_f_cod"
@@ -1376,10 +1541,15 @@
             "gfm_fucking_cold"
         ],
         "gaperon": [
-            "gaperon_hq"
+            "gaperon_hq",
+            "gaperon_brit",
+            "gaperon_ru",
+            "gaperon_rus"
         ],
         "cafe2": [
-            "cafe"
+            "cafe",
+            "cafe2_ru",
+            "cafe_ru"
         ],
         "gfm_anothertown": [
             "gfm_anothertownr"
@@ -1388,14 +1558,16 @@
             "gfm_sabesway_du_mot_hq"
         ],
         "ghetto_sd": [
-            "swat_ghetto"
+            "swat_ghetto",
+            "rev_swat_ghetto"
         ],
         "gp_callofduty2": [
             "gp_callofduty"
         ],
         "grajsko_crno": [
             "grajsko_crno_hq",
-            "grajsko_ru"
+            "grajsko_ru",
+            "grajsko_crno_ang"
         ],
         "haunted_red": [
             "haunted_red_hqru",
@@ -1408,7 +1580,8 @@
             "hob_foy_sd"
         ],
         "industrial_sd": [
-            "swat_industrial"
+            "swat_industrial",
+            "rev_swat_industrial"
         ],
         "inselburg": [
             "inselburg_ru"
@@ -1417,7 +1590,8 @@
             "island_assault_bas"
         ],
         "jordan": [
-            "jordan_market_ru"
+            "jordan_market_ru",
+            "jordan_market_mp"
         ],
         "mp_kharkov": [
             "kharkov_sd"
@@ -1432,10 +1606,8 @@
             "lolv4"
         ],
         "lw_damaucamp": [
-            "lw_damaucamp_ru"
-        ],
-        "madmax_italy": [
-            "madmax_italy_r"
+            "lw_damaucamp_ru",
+            "damaucamp"
         ],
         "mapperstown": [
             "mapperstown2_ru",
@@ -1448,7 +1620,8 @@
             "marktplatz_ru"
         ],
         "mash_lib": [
-            "mash_lib_r"
+            "mash_lib_r",
+            "mp_uo_mashlib"
         ],
         "micewars_fritz_v1": [
             "micewars_ru"
@@ -1466,7 +1639,8 @@
             "mp_lost_patrol"
         ],
         "mp_african_slaughter_v1": [
-            "fg_african_slaughter"
+            "fg_african_slaughter",
+            "mp_african_slaughter"
         ],
         "mp_alamo": [
             "mp_alamo_ru"
@@ -1475,7 +1649,8 @@
             "mp_alypenia_fire"
         ],
         "mp_arnhem": [
-            "mp_arnhem_ru"
+            "mp_arnhem_ru",
+            "ctf_arnhem"
         ],
         "mp_basra": [
             "basrah"
@@ -1488,7 +1663,8 @@
         ],
         "3l_nowayacross_cod_night": [
             "3l_nowayacross_cod1_night",
-            "hhk_3l_nowayacross_cod_night"
+            "hhk_3l_nowayacross_cod_night",
+            "mp_no_way_across"
         ],
         "10_tanks": [
             "bof_tanks"
@@ -1524,14 +1700,16 @@
             "hhk_3l_nowayacross_cod1"
         ],
         "mp_vok_final_day": [
-            "hhk_vok_sniper"
+            "hhk_vok_sniper",
+            "vok_sniper"
         ],
         "mp_deadly_arena": [
             "hhk_mp_deadly_arena"
         ],
         "snipers_town": [
             "hhk_snipers_town",
-            "hhk_snipers_town_final"
+            "hhk_snipers_town_final",
+            "snipers_town_f"
         ],
         "hamlet": [
             "hamlet_ru"
@@ -1549,14 +1727,17 @@
             "d_harbor_ru"
         ],
         "ifb_uo_harbor": [
-            "lw_harbor"
+            "lw_harbor",
+            "mp_uo_harbor_beta",
+            "nwg_harbor"
         ],
         "industrial_zone": [
             "industrial_zone_ru",
             "indus_z"
         ],
         "island_assault_v2": [
-            "island_assault_v1"
+            "island_assault_v1",
+            "island_assault"
         ],
         "iss_bunker": [
             "iss_bunker_b"
@@ -1573,9 +1754,11 @@
         "iss_sniperarena_v2": [
             "iss_onlyarena"
         ],
-        "hhk_islands_final": [
+        "islands_f": [
             "hhk_islands_ii",
-            "hhk_mp_islands"
+            "hhk_mp_islands",
+            "hhk_islands_final",
+            "islands_final"
         ],
         "omc_snipertowersdm": [
             "omc_snipertowerstdm",
@@ -1650,6 +1833,1162 @@
             "watertrap_v3",
             "watertrap_v4",
             "watertrap_v5"
+        ],
+        "9thsf_village": [
+            "9th_village_ru"
+        ],
+        "oilrig": [
+            "asg_oilrig_day",
+            "mp_oilrig"
+        ],
+        "asus_bathroom": [
+            "asus_bathroom_final"
+        ],
+        "asus_kitchen_rat2": [
+            "asus_kitchen_rat",
+            "bof_kitchen_bugs"
+        ],
+        "hhk_cst_autobahn": [
+            "cst_autobahn"
+        ],
+        "ds_beta4": [
+            "dam_sniper",
+            "esa_damsniper"
+        ],
+        "dawnville-station": [
+            "hhk_dawnville-st"
+        ],
+        "ship-snipers-f": [
+            "hhk_ship-snipers-f"
+        ],
+        "sniper1944_v2": [
+            "hhk_sniper1944_v2"
+        ],
+        "station_depot_sniper_day": [
+            "hhk_station_depot_sniper_day"
+        ],
+        "station_depot_sniper_night": [
+            "hhk_station_depot_sniper_night"
+        ],
+        "gorge_mines": [
+            "hhk_gorge_mines",
+            "mp_gorge_mines"
+        ],
+        "islands_3_day": [
+            "hhk_islands_3_day"
+        ],
+        "islands_3_night": [
+            "hhk_islands_3_night"
+        ],
+        "xs_sniperwood_day": [
+            "hhk_xs_sniperwood_day"
+        ],
+        "sniperwood_night": [
+            "hhk_xs_sniperwood_night",
+            "xs_sniperwood_night"
+        ],
+        "asus_dawnville_sniper_f": [
+            "icsl_dawnville_sniper"
+        ],
+        "mp_smalldawn": [
+            "iss_smalldawn"
+        ],
+        "carrier_sd": [
+            "rev_swat_carrier"
+        ],
+        "swat_garreton": [
+            "rev_swat_garreton"
+        ],
+        "swat_hotchkiss": [
+            "rev_swat_hotchkiss"
+        ],
+        "mp_medusacorp": [
+            "rev_swat_medusacorp"
+        ],
+        "swat_methlab": [
+            "rev_swat_methlab",
+            "mp_methlab"
+        ],
+        "swat_suburbia": [
+            "rev_swat_suburbia",
+            "suburbia_sd"
+        ],
+        "trainingarea_sd": [
+            "rev_swat_trainingarea",
+            "mp_trainingarea_ru"
+        ],
+        "rrms_sewer_rat": [
+            "rrms_sewer_rat_tdm"
+        ],
+        "rittergut": [
+            "rittergut-ru"
+        ],
+        "s-v_tropic-oasis": [
+            "s-v_tropic-oasis-rev"
+        ],
+        "sk2_forest_gun": [
+            "sk2_forest_gun_2"
+        ],
+        "snipe_harbor_final": [
+            "snipe_harborv3",
+            "snipe_harbor_hhk"
+        ],
+        "suicide_creek": [
+            "suicide_creek_v2"
+        ],
+        "thebreakingpoint": [
+            "the_breaking_point_night"
+        ],
+        "mp_war_room": [
+            "the_giants_room"
+        ],
+        "the-towers": [
+            "two-towers",
+            "mp_two_towers"
+        ],
+        "hhk_winter_war": [
+            "winter_war"
+        ],
+        "mp_twintowers": [
+            "zzz_towerwatch2007"
+        ],
+        "ctf_abbey": [
+            "abbeydore"
+        ],
+        "mp_ambleve": [
+            "ambleve",
+            "mp_road_to_ambleve"
+        ],
+        "fg_barns": [
+            "barns"
+        ],
+        "foy_belgium": [
+            "belgium",
+            "ax_foy"
+        ],
+        "mp_br3court": [
+            "brecourt_bas"
+        ],
+        "fg_call_to_duty": [
+            "callevard",
+            "mp_callevard"
+        ],
+        "cod2_mp_carentanld": [
+            "cod2_carentan"
+        ],
+        "cod2_mp_dawnville": [
+            "cod2_dawnville"
+        ],
+        "b50_bunkerhill": [
+            "colina"
+        ],
+        "mp_cove": [
+            "cove"
+        ],
+        "mp_dawnville_west": [
+            "dawnville_west"
+        ],
+        "mp_decoy2": [
+            "decoy"
+        ],
+        "b50_forest": [
+            "forest"
+        ],
+        "b50_warehouse": [
+            "galpon"
+        ],
+        "mp_heavens_gate": [
+            "hells",
+            "mp_hells_gate",
+            "mp_hells_gate_beta",
+            "mp_hells_gate_beta2"
+        ],
+        "kass04b": [
+            "kass"
+        ],
+        "kursk_sd": [
+            "kursk"
+        ],
+        "lw_lars_land4": [
+            "lars_land4"
+        ],
+        "mp_matmata": [
+            "matmata"
+        ],
+        "mp_nebelsbad": [
+            "nebelsbad",
+            "mp_nebelsbad_ru"
+        ],
+        "mp_notitaly": [
+            "notitaly"
+        ],
+        "mp_rhin3": [
+            "rhin3",
+            "mp_rhine_beta"
+        ],
+        "mp_rhinevalley": [
+            "rhinevalley",
+            "rhine_russian",
+            "rhine_sd"
+        ],
+        "mp_sicily": [
+            "sicily",
+            "mp_sicily_ru",
+            "mp_sicily_wtr_am",
+            "mp_sicily_wtr_br",
+            "mp_sicily_wtr_ru"
+        ],
+        "dr_small_one": [
+            "small_one"
+        ],
+        "mp_uf_sovietfactory": [
+            "sovietfactory"
+        ],
+        "mp_tigersnow": [
+            "tigertown",
+            "tigertown_ru",
+            "tt_ru_ctf"
+        ],
+        "xp_toujane": [
+            "toujane",
+            "xp_toujane_ru"
+        ],
+        "b50_entrenched": [
+            "trinchera"
+        ],
+        "af_town_sd": [
+            "tunisiantown",
+            "afmp_town",
+            "karbala",
+            "mp_um_tunisiantown"
+        ],
+        "mp_vierville_ba": [
+            "vierville",
+            "mp_uo_vierville"
+        ],
+        "mp_wesel2_b2": [
+            "wesel"
+        ],
+        "mp_winter_fury": [
+            "winter_fury"
+        ],
+        "ponyri_panic_ru": [
+            "fg_ponyri_panic",
+            "ponyri_panic_arty"
+        ],
+        "af_desert_storm": [
+            "af_desert_storm2"
+        ],
+        "um_kasserinemaze": [
+            "um_kasserinemaze2"
+        ],
+        "peleliu": [
+            "um_peleliu"
+        ],
+        "af_castled_sd": [
+            "afmp_castled",
+            "castled",
+            "mp_desert_stormc2",
+            "mp_um_desert_storm",
+            "mp_um_desert_storm2"
+        ],
+        "mp_el_arid": [
+            "afmp_el_arid",
+            "el_arid",
+            "mp_um_el_arid"
+        ],
+        "mp_af1": [
+            "afmp_fsolaro"
+        ],
+        "aquitain3": [
+            "aquitaine_2"
+        ],
+        "bad_bunker": [
+            "bad_bunker_f"
+        ],
+        "bad_road": [
+            "bad_road_final"
+        ],
+        "bas_farm_b3": [
+            "bas_farm_b2"
+        ],
+        "bircheshead_sd": [
+            "bircheshead_sd_ru"
+        ],
+        "mp_neuville_uo": [
+            "bm_neuville_uo",
+            "mp_neuville_lib"
+        ],
+        "bsd_cg_westwall": [
+            "bsd_cg_westwall_brit",
+            "bsd_cg_westwall_ru"
+        ],
+        "csb3": [
+            "candyshop_beta"
+        ],
+        "checkmate": [
+            "checkmate_ru"
+        ],
+        "clanmap14": [
+            "clanmap14ru"
+        ],
+        "gfm_pipeline": [
+            "cm_pipeline"
+        ],
+        "cogs_of_war": [
+            "cogs_of_war2"
+        ],
+        "trenches": [
+            "ctf_trenches",
+            "ctf_trenches2",
+            "ctf_trenches3"
+        ],
+        "cuf_hangars": [
+            "cuf_hangars_final"
+        ],
+        "cuf_snowpatrol_f": [
+            "cuf_snowpatrol_f_ce"
+        ],
+        "desert": [
+            "desert_ru"
+        ],
+        "exil-die-verbannten": [
+            "die-verbannten_ru"
+        ],
+        "dm_home": [
+            "dm_home_v12"
+        ],
+        "downtown_stalingrad": [
+            "downtown_stalingrad_v1"
+        ],
+        "mp_deathrun_hard": [
+            "dr_hard"
+        ],
+        "knob_end": [
+            "dr_knob_end"
+        ],
+        "mp_dust3": [
+            "dust3_ru"
+        ],
+        "entrenchments": [
+            "entrenchments_noextras"
+        ],
+        "mp_sniperarena": [
+            "esa_sniperarena"
+        ],
+        "ff56_st_eugene": [
+            "eugene_ru"
+        ],
+        "fenneks_frost": [
+            "fenneks_frost_v2"
+        ],
+        "gfm_another_town": [
+            "ff56_mikecod3",
+            "salerno"
+        ],
+        "gfm_saintlo_night": [
+            "ff56_saintlo_night"
+        ],
+        "fg_gallery": [
+            "fg_gallery2"
+        ],
+        "mp_toujane_tunisia": [
+            "fg_toujane_tunisia_russian",
+            "toujane_tunisia_ru"
+        ],
+        "tower_wars": [
+            "fg_tower_wars"
+        ],
+        "fort_wreck_final": [
+            "fort_wreck_beta"
+        ],
+        "ols_foy": [
+            "foysniper"
+        ],
+        "free_port_f": [
+            "free_port_final",
+            "mp_free_port_f"
+        ],
+        "frozens_pyramidv1": [
+            "frozens_pyramidv2"
+        ],
+        "gb_sd1_am": [
+            "gb_sd1_br",
+            "gb_sd1_ru"
+        ],
+        "mp_cassino": [
+            "gfm_cassino",
+            "mp_cassino_lib"
+        ],
+        "fight": [
+            "gfm_fight"
+        ],
+        "mp_fourregerre": [
+            "gfm_fourregerre",
+            "mp_fourregerre_ru"
+        ],
+        "mp_uo_provence": [
+            "gfm_provence",
+            "provence_ru"
+        ],
+        "mp_uo_provence_night": [
+            "gfm_provence_night",
+            "provence_night_ru"
+        ],
+        "second_coming": [
+            "gfm_second_coming",
+            "sc_beta2"
+        ],
+        "mp_grane": [
+            "grane-sd"
+        ],
+        "grunt_no_bikes": [
+            "grunt_final"
+        ],
+        "mp_harbor2": [
+            "harbor2_sd"
+        ],
+        "mp_brewery": [
+            "hh_brewery2",
+            "mp_brewery_ru"
+        ],
+        "the-killing-zone": [
+            "hh_killzone"
+        ],
+        "serenity_night_final": [
+            "hhk_serenity_night_final"
+        ],
+        "hightown": [
+            "hightown_ctf"
+        ],
+        "mp_hill_33": [
+            "hill_f",
+            "koth"
+        ],
+        "hob_defiance_tdm": [
+            "hob_defiance"
+        ],
+        "hotchkiss_r": [
+            "hotchkiss",
+            "hotchkiss_ru"
+        ],
+        "mp_church_island_sniper": [
+            "icsl_church_island_final"
+        ],
+        "island_madness": [
+            "island_madness3"
+        ],
+        "islands": [
+            "islands_nofog"
+        ],
+        "jordansfate": [
+            "jordans_fate_ru",
+            "jordansfate2",
+            "lw_jordans_fate_final",
+            "lw_neds_revenge"
+        ],
+        "killhouse": [
+            "killhouse_ru"
+        ],
+        "swat_kruku_police": [
+            "kruku_police"
+        ],
+        "lenin_square": [
+            "lenin_square_quiet"
+        ],
+        "minas_tirith2_mtl": [
+            "minas_tirith_ru",
+            "tsl_minas_tirith"
+        ],
+        "mortuary": [
+            "mortuary2_re"
+        ],
+        "spinx": [
+            "mp_360_aim"
+        ],
+        "outpost": [
+            "mp_b.b.c.post"
+        ],
+        "mp_itter": [
+            "mp_ba_crusader"
+        ],
+        "esville_mw": [
+            "mp_esville_final"
+        ],
+        "mp_msia_ru": [
+            "mp_msia2"
+        ],
+        "mp_jerky": [
+            "mp_the_apartment"
+        ],
+        "mp_v2": [
+            "mp_v2_facility"
+        ],
+        "aaron_manor_island": [
+            "mp_aaron_manor_island"
+        ],
+        "ac_africancity_uo": [
+            "mp_african_city"
+        ],
+        "mp_airbase-assault": [
+            "mp_airbase-assault-final"
+        ],
+        "mp_arnsdorf_np": [
+            "mp_arnsdorf"
+        ],
+        "lw_folio": [
+            "mp_attache_case"
+        ],
+        "auvers_sd": [
+            "mp_auvers_day"
+        ],
+        "dob_ice": [
+            "mp_az_ice_v2"
+        ],
+        "mp_carpark": [
+            "mp_bad_garage",
+            "park-a-lot",
+            "park-a-lot-ns"
+        ],
+        "mp_boobville": [
+            "mp_boobville_j"
+        ],
+        "gfm_borisovka2_night": [
+            "mp_borisovka"
+        ],
+        "mp_brjansk": [
+            "mp_brjansk_beta3"
+        ],
+        "mp_buzzys_village_v2": [
+            "mp_buzzys_ru",
+            "mp_buzzys_village_ru"
+        ],
+        "mp_carentan_bg2": [
+            "mp_carentan_bg"
+        ],
+        "mp_carentan_winter19": [
+            "mp_carentan_winter"
+        ],
+        "fort_oceane": [
+            "mp_channel_islands"
+        ],
+        "mp_cherkassy16": [
+            "mp_cherkassy"
+        ],
+        "benouville": [
+            "mp_cod_benouville"
+        ],
+        "lw_csl": [
+            "mp_csl"
+        ],
+        "mp_dawnville_ba1": [
+            "mp_dawnville_ba2"
+        ],
+        "deadsbox_8": [
+            "mp_deadsbox_3",
+            "mp_deadsbox_8"
+        ],
+        "mp_depotation": [
+            "mp_depotation_ru"
+        ],
+        "mp_uo_wolfish": [
+            "mp_ecf_wolfish",
+            "mp_wolfish_ecf"
+        ],
+        "mp_ex_nihilo": [
+            "mp_ex_nihilo_uk"
+        ],
+        "fortress_ru": [
+            "mp_fortress"
+        ],
+        "gfm_foy_small": [
+            "mp_foy2"
+        ],
+        "foy_lite": [
+            "mp_foy_lite",
+            "mp_foy_lite1"
+        ],
+        "mp_foy": [
+            "mp_foy_russian_beta",
+            "mp_foy_withcars"
+        ],
+        "mp_foy_south_z": [
+            "mp_foy_south",
+            "mp_foy_south2"
+        ],
+        "goldeneye_bunker": [
+            "mp_goldeneye_bunker"
+        ],
+        "mp_halo_longest_v2": [
+            "mp_halo_longest_v4"
+        ],
+        "mp_harbor_rip": [
+            "mp_harbor_rip2"
+        ],
+        "mp_hm": [
+            "mp_hatfields_mccoys"
+        ],
+        "haugesund_docks": [
+            "mp_haugesund_docks"
+        ],
+        "gfm_heldoorn": [
+            "mp_heldoorn"
+        ],
+        "mp_hells_gate_small": [
+            "mp_hells_gate_town",
+            "mp_hells_gate_town_beta",
+            "mp_hells_gate_town_beta2"
+        ],
+        "mp_hourglass": [
+            "mp_hourglassbeta"
+        ],
+        "mp_insanity": [
+            "mp_insanity2"
+        ],
+        "swat_mp_kam4": [
+            "mp_kam4"
+        ],
+        "mp_kasserinepass": [
+            "mp_kasserine_pass"
+        ],
+        "kokkai_sd": [
+            "mp_kokkai"
+        ],
+        "mp_kriegstadt": [
+            "mp_kriegstadt_int"
+        ],
+        "mp_kurskiii": [
+            "mp_kursk2"
+        ],
+        "landskron_2018": [
+            "mp_landskron"
+        ],
+        "mp_langen_gap": [
+            "mp_langen_gap_final"
+        ],
+        "mp_launcher": [
+            "mp_launcherv15"
+        ],
+        "mp_lazur_final": [
+            "mp_lazur_beta2"
+        ],
+        "bm_malta_uo": [
+            "mp_malta_lib",
+            "mp_uo_malta"
+        ],
+        "mp_masalb": [
+            "mp_masalb_ru"
+        ],
+        "mp_mayenn3": [
+            "mp_mayenne_beta"
+        ],
+        "mp_mayenne": [
+            "mp_mayenne_winter"
+        ],
+        "mp_mikecod2": [
+            "mp_mikecod2_ru"
+        ],
+        "mp_miniharbor": [
+            "mp_miniharbor_v2"
+        ],
+        "mud_dusk": [
+            "mp_mud_dusk"
+        ],
+        "mp_noordereiland_final": [
+            "mp_noordereiland",
+            "mp_noordereiland_lite"
+        ],
+        "mp_panzermine": [
+            "mp_panzermine_ns",
+            "mp_panzermine_ru"
+        ],
+        "mp_pcgo_christmas_party": [
+            "mp_pcgo_christmas_party_ru"
+        ],
+        "mp_peaks": [
+            "mp_peaks_beta",
+            "mp_peaks_lib"
+        ],
+        "mp_um_peleliu": [
+            "mp_peleliu2_beta"
+        ],
+        "kirmes_v2": [
+            "mp_pokerface2",
+            "mp_pokerface_quiet"
+        ],
+        "mp_quincy": [
+            "mp_quincy_ru"
+        ],
+        "mp_race": [
+            "mp_race2"
+        ],
+        "big_tits_tight_asses": [
+            "mp_raiders"
+        ],
+        "rammstein_v4": [
+            "mp_rammstein_beta3"
+        ],
+        "rat_patrol": [
+            "mp_rat_patrol"
+        ],
+        "mp_redsquare_beta": [
+            "mp_redsquare",
+            "mp_um_redsquare"
+        ],
+        "mp_saint-rush": [
+            "mp_saint-rush1",
+            "mp_st_rush",
+            "saint-rush-am",
+            "saint-rush-br",
+            "saint-rush-ru"
+        ],
+        "mp_salernesbeta": [
+            "mp_salernes",
+            "mp_salernes_ru"
+        ],
+        "mp_shark": [
+            "mp_shark_ru"
+        ],
+        "swat_mp_shipment": [
+            "mp_shipment_pablo"
+        ],
+        "sidesnipe": [
+            "mp_sidesnipe"
+        ],
+        "mp_smith_br": [
+            "mp_smith",
+            "mp_smith_ru",
+            "mp_smith_us"
+        ],
+        "sniper_hanger": [
+            "mp_sniper_hanger_b2"
+        ],
+        "mp_plateau_winter": [
+            "mp_snow_plateau"
+        ],
+        "mp_barbarossa_2": [
+            "mp_specki_barbarossa",
+            "mp_uo_barbarossa",
+            "mp_uo_barbarossa_beta2"
+        ],
+        "stachanov": [
+            "mp_stachanov"
+        ],
+        "submarine_base_f": [
+            "mp_submarine_base"
+        ],
+        "mp_temple_am": [
+            "mp_temple_br",
+            "mp_temple_ru"
+        ],
+        "mp_tfse": [
+            "mp_the_front_final",
+            "mp_the_front_final_ce"
+        ],
+        "the_keep": [
+            "mp_the_keep"
+        ],
+        "trenchville": [
+            "mp_trenchville",
+            "trenchville_beta2"
+        ],
+        "mp_uboat-depot_final": [
+            "mp_uboat-depot"
+        ],
+        "mp_ulmenhof_nacht": [
+            "mp_ulmenhof_morgen"
+        ],
+        "ff56_biggerbrecourt": [
+            "mp_um_breville"
+        ],
+        "mp_kharkov_square": [
+            "mp_um_kharkov_square"
+        ],
+        "univermag": [
+            "mp_univermag"
+        ],
+        "fortrestown_ru": [
+            "mp_uo_fortrestown"
+        ],
+        "mp_uo_ardennes1944": [
+            "mp_uo_ardennes1944_beta1",
+            "mp_uo_ardennes1944_beta2"
+        ],
+        "ff56_pegasus_bridge_night": [
+            "mp_uo_benouville_night"
+        ],
+        "gfm_borisovka2": [
+            "mp_uo_borisovka"
+        ],
+        "gfm_brjansk2b": [
+            "mp_uo_brjansk2"
+        ],
+        "mp_broadsword": [
+            "mp_uo_broadsword_lg_beta"
+        ],
+        "mp_broadsword_sm": [
+            "mp_uo_broadsword_sm_beta"
+        ],
+        "mp_uo_carnagie": [
+            "mp_uo_carnagie_lib"
+        ],
+        "mp_uo_cathedral": [
+            "mp_uo_cathedral_ru"
+        ],
+        "gfm_chateau_de_vaumicel": [
+            "mp_uo_chateau_de_vaumicel"
+        ],
+        "fortyville_ru": [
+            "mp_uo_fortyville"
+        ],
+        "mp_gunassault2": [
+            "mp_uo_gunassault_beta1",
+            "mp_uo_gunassault_beta2"
+        ],
+        "gfm_uo_nuenen_v14": [
+            "mp_uo_nuenen_v14"
+        ],
+        "mm_shipment": [
+            "mp_uo_shipment"
+        ],
+        "mp_uo_smolensk": [
+            "mp_uo_smolensk_1.1",
+            "smolensk_beta2"
+        ],
+        "mp_uo_townassault": [
+            "mp_uo_townassault_beta"
+        ],
+        "mp_darkdays": [
+            "mp_uo_trachimbrod"
+        ],
+        "mp_uo_tuchola_b3": [
+            "mp_uo_tucholaforest_094"
+        ],
+        "mp_utahbeach": [
+            "mp_uo_utahbeach"
+        ],
+        "mw_verschneit": [
+            "mp_uo_verschneit"
+        ],
+        "mp_winter_wilsum": [
+            "mp_uo_wilsum"
+        ],
+        "uovok_day": [
+            "mp_uovok_ru"
+        ],
+        "mp_v2_ver2": [
+            "mp_v2_ver1"
+        ],
+        "gfm_valleyassault_b2": [
+            "mp_valleyassault_b2"
+        ],
+        "valleyv1": [
+            "mp_valleycrazy"
+        ],
+        "ff56_valogne_final": [
+            "mp_valogne_final"
+        ],
+        "uo_vengeance": [
+            "mp_vengeance"
+        ],
+        "mp_water_harbor9": [
+            "mp_water_harbor9b"
+        ],
+        "mp_wild_vatican": [
+            "mp_wild_vatican_ru"
+        ],
+        "mp_windmills": [
+            "mp_windmills_r"
+        ],
+        "mp_p4trol": [
+            "mp_winterambush",
+            "winterambush_ru"
+        ],
+        "mp_winterofwar": [
+            "mp_winterofwar2"
+        ],
+        "ff56_wolf_square": [
+            "mp_wolfsquare_publicbeta"
+        ],
+        "mp_the_tribute": [
+            "mp_world_trade_center"
+        ],
+        "mpt_aim": [
+            "mpt_aim_b",
+            "mpt_aim_r"
+        ],
+        "mto_alberta": [
+            "mto_alberta_beta"
+        ],
+        "mp_uphillstreet": [
+            "mto_uphillstreet",
+            "mto_uphillstreet2"
+        ],
+        "beta1": [
+            "munitions_factory"
+        ],
+        "myp_bridge2": [
+            "myp_bridge3"
+        ],
+        "narvik": [
+            "narvik_ru"
+        ],
+        "mp_nawak": [
+            "nawak_day"
+        ],
+        "nebula": [
+            "nebula_nm"
+        ],
+        "neubeauville": [
+            "neubeauville_2am",
+            "neubeauville_2ru"
+        ],
+        "gg_harbor_extra": [
+            "nexus_harbor"
+        ],
+        "mp_northwood": [
+            "northwood_am",
+            "northwood_br",
+            "northwood_ru"
+        ],
+        "mp_chateau_sd": [
+            "nwg_chateau_hq"
+        ],
+        "mp_oasis": [
+            "oasis_sd"
+        ],
+        "obers_ru": [
+            "obersalzberg"
+        ],
+        "mp_omaha_final": [
+            "omaha-j5"
+        ],
+        "omaha_mohaa": [
+            "omaha-moh-final"
+        ],
+        "mp_omahabeach": [
+            "omaha-serum",
+            "omaha-wat"
+        ],
+        "doggreen_beach": [
+            "omaha-vikings-sd",
+            "uo_vikings_omaha"
+        ],
+        "mp_omaha": [
+            "omaha_beach_easy_red",
+            "omaha_beach_easy_red_z"
+        ],
+        "mp_acrosstheborder": [
+            "onex_acrosstheborder"
+        ],
+        "bridge": [
+            "onex_bridge",
+            "rdx_bridge"
+        ],
+        "alejandria": [
+            "osl_alejandria"
+        ],
+        "devils_cliff": [
+            "osl_devils_cliff"
+        ],
+        "water_falls": [
+            "osl_water_falls"
+        ],
+        "outlawsdv-snow": [
+            "outlawsdv-snownight"
+        ],
+        "ff56_passiondale": [
+            "passiondale"
+        ],
+        "mp_pestilence": [
+            "pestilence_sd",
+            "pestilence_sd_ru"
+        ],
+        "gb_sd2": [
+            "piss-haus-park",
+            "veltins_plus"
+        ],
+        "gfm_plaisance_du_gers": [
+            "plaisence_du_gers_uo"
+        ],
+        "ponyri_west": [
+            "ponyri_night"
+        ],
+        "mp_bbc_ponyri_w": [
+            "ponyri_sd"
+        ],
+        "rakekniven_cem_final": [
+            "rakekniven_cem_mtl"
+        ],
+        "rathouse_v3": [
+            "rathouse_v3_ru"
+        ],
+        "rednight": [
+            "rednight_ru"
+        ],
+        "reinsville2": [
+            "reinsville",
+            "reinsville1.1",
+            "reinsville2_ru",
+            "reinsville_hq"
+        ],
+        "remagen_sd": [
+            "remagen_ctf"
+        ],
+        "research_facility": [
+            "research_facility_ru"
+        ],
+        "rrms_house_of_rock_v2": [
+            "rrms_house_of_rock"
+        ],
+        "rrms_toybox_snpr": [
+            "rrms_toybox"
+        ],
+        "mp_saint-lo": [
+            "saint_lo_ru"
+        ],
+        "st_vith": [
+            "saint_vith",
+            "st_vith_ru"
+        ],
+        "ff56_saintlo": [
+            "saintlo_normandy"
+        ],
+        "scc_treatment": [
+            "scc_treatment_ru"
+        ],
+        "scqc_entrepot": [
+            "scqc_entrepot_russian"
+        ],
+        "mp_scrap_scuffle": [
+            "scrap_scuffle_sd"
+        ],
+        "section_z": [
+            "section_z2"
+        ],
+        "section_z_ext": [
+            "section_z_ext2"
+        ],
+        "sgt_peppers_retreat_b1": [
+            "sgt_peppers_ru"
+        ],
+        "mp_sheltercomplex": [
+            "sheltercomplex_ru"
+        ],
+        "shootout": [
+            "shootout_r"
+        ],
+        "mp_small_winter_town": [
+            "small_ru"
+        ],
+        "snowy": [
+            "snowy_ru"
+        ],
+        "mp_spidertown_final": [
+            "spidertown_ru"
+        ],
+        "ss_hauptquartier": [
+            "ss_headquarters"
+        ],
+        "stanjel_winter_am": [
+            "stanjel_winter_br",
+            "stanjel_winter_ru"
+        ],
+        "mp_stargate": [
+            "stargate_ru"
+        ],
+        "xs_suburban_warfare": [
+            "suburban_warfare_2"
+        ],
+        "talmont": [
+            "talmont_basp",
+            "talmont_r"
+        ],
+        "team_zero": [
+            "team_zero2"
+        ],
+        "tenementshq": [
+            "tenements"
+        ],
+        "the_fall": [
+            "the_fall2"
+        ],
+        "therock_night": [
+            "the_rock_night_mtl"
+        ],
+        "tid_rip": [
+            "tid_rip_ru"
+        ],
+        "mp_tigerhunt": [
+            "tigerhunt_nomg"
+        ],
+        "mp_uo_tonkatown": [
+            "tonkatown_ru"
+        ],
+        "tonsured": [
+            "tonsured_sd"
+        ],
+        "trailerpark": [
+            "trailerpark_sd"
+        ],
+        "ubp_headquarters_1944": [
+            "ubp_hq_sd"
+        ],
+        "dasboot": [
+            "uo_dasboot"
+        ],
+        "desertbase": [
+            "uo_desertbase"
+        ],
+        "stilleszerstoertesdorf": [
+            "uo_destroyedvillage_br",
+            "uo_destroyedvillage_ru"
+        ],
+        "mp_peenemunde": [
+            "uo_peenemunde"
+        ],
+        "uo_saint_nazaire1_1": [
+            "uo_saint_nazaire"
+        ],
+        "mp_vok_final_night": [
+            "uovok_night"
+        ],
+        "mp_uo_vaddhe": [
+            "vaddhe_b"
+        ],
+        "uodocks_beta": [
+            "wakka-uodocks"
+        ],
+        "wawa_redux_british": [
+            "wawa_redux_american",
+            "wawa_redux_russian"
+        ],
+        "winterside_r": [
+            "winterside_ru"
+        ],
+        "wolf_creek": [
+            "wolf_creek_winter"
+        ],
+        "woodlands": [
+            "woodlands_ru"
+        ],
+        "xp_hanoi": [
+            "xp_hanoi_uo"
+        ],
+        "ff56_hanoi_uo_winter": [
+            "xp_hanoi_winter"
+        ],
+        "xp_standoff": [
+            "xp_standoff_am",
+            "xp_standoff_br",
+            "xp_standoff_ru",
+            "xp_standoff_uo"
+        ],
+        "small": [
+            "zsmall2"
+        ],
+        "gfm_103rdville_hq": [
+            "zzzdrunksville"
         ]
     }
 }
