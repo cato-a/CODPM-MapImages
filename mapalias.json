@@ -286,7 +286,8 @@
         ],
         "mp_stcomedumont": [
             "swat_stcomedumont",
-            "gfm_stcomedumont"
+            "gfm_stcomedumont",
+            "stcomedumont_beta"
         ],
         "mp_stemere-sd": [
             "mp_stemere-tdm"
@@ -494,8 +495,9 @@
         "mp_dw_clans_titanic_night": [
             "swat_dw_clans_titanic_night"
         ],
-        "viaduct_r2": [
-            "swat_viaduct"
+        "viaduct_r3": [
+            "swat_viaduct",
+            "viaduct_r2"
         ],
         "backyard_rebellion": [
             "swat_backyard_rebellion"
@@ -927,7 +929,8 @@
             "gfm_vasica"
         ],
         "viaduct": [
-            "gfm_viaduct"
+            "gfm_viaduct",
+            "viaduct_m"
         ],
         "mp_vierville_night": [
             "gfm_vierville"
@@ -1199,7 +1202,8 @@
         "uo_neuville": [
             "uo_neuville_am",
             "uo_neuville_br",
-            "uo_neuville_ru"
+            "uo_neuville_ru",
+            "uo_neuville_final"
         ],
         "mp_oase": [
             "uo_oase_2",
@@ -1230,7 +1234,8 @@
         ],
         "atb_uo_edition": [
             "swat_atb",
-            "atb_uo_edition_fixed"
+            "atb_uo_edition_fixed",
+            "zzz_atb_uo_edition2007"
         ],
         "awp": [
             "dh_awp",
@@ -1608,6 +1613,43 @@
         ],
         "sos_secretbase_b": [
             "sos_secretbaseii_d"
+        ],
+        "mp_cuf_depot": [
+            "cuf_depot_s",
+            "cdsmall"
+        ],
+        "svr_rolling_kansas": [
+            "svr_rolling_kansas2"
+        ],
+        "sandtrap_v3": [
+            "sandtrap_v2"
+        ],
+        "severnaya_bunker": [
+            "severnaya_hq"
+        ],
+        "snipe-a-lot_night": [
+            "hhk_snipe-a-lot_n"
+        ],
+        "brokentown": [
+            "brokentown_final"
+        ],
+        "tobruk": [
+            "tobruk_no_pak",
+            "tobruk_patch"
+        ],
+        "toxic_trench_warfare": [
+            "toxic_trench_warfare_se"
+        ],
+        "mp_uo_trom_mart": [
+            "trom_mart_ru"
+        ],
+        "uhs_muppet_on_the_run": [
+            "uhs_muppet_on_the_run_final"
+        ],
+        "watertrap": [
+            "watertrap_v3",
+            "watertrap_v4",
+            "watertrap_v5"
         ]
     }
 }
